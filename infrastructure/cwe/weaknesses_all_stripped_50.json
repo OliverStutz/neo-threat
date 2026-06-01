@@ -1,0 +1,4432 @@
+[
+  {
+    "id": "CWE-1004",
+    "name": "Sensitive Cookie Without 'HttpOnly' Flag",
+    "description": "The product uses a cookie to store sensitive in..."
+  },
+  {
+    "id": "CWE-1007",
+    "name": "Insufficient Visual Distinction of Homoglyphs Presented to User",
+    "description": "The product displays information or identifiers..."
+  },
+  {
+    "id": "CWE-102",
+    "name": "Struts: Duplicate Validation Forms",
+    "description": "The product uses multiple validation forms with..."
+  },
+  {
+    "id": "CWE-1021",
+    "name": "Improper Restriction of Rendered UI Layers or Frames",
+    "description": "The web application does not restrict or incorr..."
+  },
+  {
+    "id": "CWE-1022",
+    "name": "Use of Web Link to Untrusted Target with window.opener Access",
+    "description": "The web application produces links to untrusted..."
+  },
+  {
+    "id": "CWE-1023",
+    "name": "Incomplete Comparison with Missing Factors",
+    "description": "The product performs a comparison between entit..."
+  },
+  {
+    "id": "CWE-1024",
+    "name": "Comparison of Incompatible Types",
+    "description": "The product performs a comparison between two e..."
+  },
+  {
+    "id": "CWE-1025",
+    "name": "Comparison Using Wrong Factors",
+    "description": "The code performs a comparison between two enti..."
+  },
+  {
+    "id": "CWE-103",
+    "name": "Struts: Incomplete validate() Method Definition",
+    "description": "The product has a validator form that either do..."
+  },
+  {
+    "id": "CWE-1037",
+    "name": "Processor Optimization Removal or Modification of Security-critical Code",
+    "description": "The developer builds a security-critical protec..."
+  },
+  {
+    "id": "CWE-1038",
+    "name": "Insecure Automated Optimizations",
+    "description": "The product uses a mechanism that automatically..."
+  },
+  {
+    "id": "CWE-1039",
+    "name": "Inadequate Detection or Handling of Adversarial Input Perturbations in Automated Recognition Mechanism",
+    "description": "The product uses an automated mechanism such as..."
+  },
+  {
+    "id": "CWE-104",
+    "name": "Struts: Form Bean Does Not Extend Validation Class",
+    "description": "If a form bean does not extend an ActionForm su..."
+  },
+  {
+    "id": "CWE-1045",
+    "name": "Parent Class with a Virtual Destructor and a Child Class without a Virtual Destructor",
+    "description": "A parent class has a virtual destructor method,..."
+  },
+  {
+    "id": "CWE-1046",
+    "name": "Creation of Immutable Text Using String Concatenation",
+    "description": "The product creates an immutable text string us..."
+  },
+  {
+    "id": "CWE-1049",
+    "name": "Excessive Data Query Operations in a Large Data Table",
+    "description": "The product performs a data query with a large ..."
+  },
+  {
+    "id": "CWE-105",
+    "name": "Struts: Form Field Without Validator",
+    "description": "The product has a form field that is not valida..."
+  },
+  {
+    "id": "CWE-1050",
+    "name": "Excessive Platform Resource Consumption within a Loop",
+    "description": "The product has a loop body or loop condition t..."
+  },
+  {
+    "id": "CWE-1052",
+    "name": "Excessive Use of Hard-Coded Literals in Initialization",
+    "description": "The product initializes a data element using a ..."
+  },
+  {
+    "id": "CWE-1058",
+    "name": "Invokable Control Element in Multi-Thread Context with non-Final Static Storable or Member Element",
+    "description": "The code contains a function or method that ope..."
+  },
+  {
+    "id": "CWE-106",
+    "name": "Struts: Plug-in Framework not in Use",
+    "description": "When an application does not use an input valid..."
+  },
+  {
+    "id": "CWE-1061",
+    "name": "Insufficient Encapsulation",
+    "description": "The product does not sufficiently hide the inte..."
+  },
+  {
+    "id": "CWE-1067",
+    "name": "Excessive Execution of Sequential Searches of Data Resource",
+    "description": "The product contains a data query against an SQ..."
+  },
+  {
+    "id": "CWE-1069",
+    "name": "Empty Exception Block",
+    "description": "An invokable code block contains an exception h..."
+  },
+  {
+    "id": "CWE-107",
+    "name": "Struts: Unused Validation Form",
+    "description": "An unused validation form indicates that valida..."
+  },
+  {
+    "id": "CWE-1071",
+    "name": "Empty Code Block",
+    "description": "The source code contains a block that does not ..."
+  },
+  {
+    "id": "CWE-1075",
+    "name": "Unconditional Control Flow Transfer outside of Switch Block",
+    "description": "The product performs unconditional control tran..."
+  },
+  {
+    "id": "CWE-1077",
+    "name": "Floating Point Comparison with Incorrect Operator",
+    "description": "The code performs a comparison such as an equal..."
+  },
+  {
+    "id": "CWE-1079",
+    "name": "Parent Class without Virtual Destructor Method",
+    "description": "A parent class contains one or more child class..."
+  },
+  {
+    "id": "CWE-108",
+    "name": "Struts: Unvalidated Action Form",
+    "description": "Every Action Form must have a corresponding val..."
+  },
+  {
+    "id": "CWE-1087",
+    "name": "Class with Virtual Method without a Virtual Destructor",
+    "description": "A class contains a virtual method, but the meth..."
+  },
+  {
+    "id": "CWE-1088",
+    "name": "Synchronous Access of Remote Resource without Timeout",
+    "description": "The code has a synchronous call to a remote res..."
+  },
+  {
+    "id": "CWE-1089",
+    "name": "Large Data Table with Excessive Number of Indices",
+    "description": "The product uses a large data table that contai..."
+  },
+  {
+    "id": "CWE-109",
+    "name": "Struts: Validator Turned Off",
+    "description": "Automatic filtering via a Struts bean has been ..."
+  },
+  {
+    "id": "CWE-1091",
+    "name": "Use of Object without Invoking Destructor Method",
+    "description": "The product contains a method that accesses an ..."
+  },
+  {
+    "id": "CWE-1093",
+    "name": "Excessively Complex Data Representation",
+    "description": "The product uses an unnecessarily complex inter..."
+  },
+  {
+    "id": "CWE-1096",
+    "name": "Singleton Class Instance Creation without Proper Locking or Synchronization",
+    "description": "The product implements a Singleton design patte..."
+  },
+  {
+    "id": "CWE-1098",
+    "name": "Data Element containing Pointer Item without Proper Copy Control Element",
+    "description": "The code contains a data element with a pointer..."
+  },
+  {
+    "id": "CWE-11",
+    "name": "ASP.NET Misconfiguration: Creating Debug Binary",
+    "description": "Debugging messages help attackers learn about t..."
+  },
+  {
+    "id": "CWE-110",
+    "name": "Struts: Validator Without Form Field",
+    "description": "Validation fields that do not appear in forms t..."
+  },
+  {
+    "id": "CWE-1100",
+    "name": "Insufficient Isolation of System-Dependent Functions",
+    "description": "The product or code does not isolate system-dep..."
+  },
+  {
+    "id": "CWE-1102",
+    "name": "Reliance on Machine-Dependent Data Representation",
+    "description": "The code uses a data representation that relies..."
+  },
+  {
+    "id": "CWE-1104",
+    "name": "Use of Unmaintained Third Party Components",
+    "description": "The product relies on third-party components th..."
+  },
+  {
+    "id": "CWE-1108",
+    "name": "Excessive Reliance on Global Variables",
+    "description": "The code is structured in a way that relies too..."
+  },
+  {
+    "id": "CWE-111",
+    "name": "Direct Use of Unsafe JNI",
+    "description": "When a Java application uses the Java Native In..."
+  },
+  {
+    "id": "CWE-1116",
+    "name": "Inaccurate Source Code Comments",
+    "description": "The source code contains comments that do not a..."
+  },
+  {
+    "id": "CWE-112",
+    "name": "Missing XML Validation",
+    "description": "The product accepts XML from an untrusted sourc..."
+  },
+  {
+    "id": "CWE-1120",
+    "name": "Excessive Code Complexity",
+    "description": "The code is too complex, as calculated using a ..."
+  },
+  {
+    "id": "CWE-1123",
+    "name": "Excessive Use of Self-Modifying Code",
+    "description": "The product uses too much self-modifying code."
+  },
+  {
+    "id": "CWE-1126",
+    "name": "Declaration of Variable with Unnecessarily Wide Scope",
+    "description": "The source code declares a variable in one scop..."
+  },
+  {
+    "id": "CWE-1127",
+    "name": "Compilation with Insufficient Warnings or Errors",
+    "description": "The code is compiled without sufficient warning..."
+  },
+  {
+    "id": "CWE-113",
+    "name": "Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting')",
+    "description": "The product receives data from an HTTP agent/co..."
+  },
+  {
+    "id": "CWE-114",
+    "name": "Process Control",
+    "description": "Executing commands or loading libraries from an..."
+  },
+  {
+    "id": "CWE-115",
+    "name": "Misinterpretation of Input",
+    "description": "The product misinterprets an input, whether fro..."
+  },
+  {
+    "id": "CWE-116",
+    "name": "Improper Encoding or Escaping of Output",
+    "description": "The product prepares a structured message for c..."
+  },
+  {
+    "id": "CWE-1164",
+    "name": "Irrelevant Code",
+    "description": "The product contains code that is not essential..."
+  },
+  {
+    "id": "CWE-117",
+    "name": "Improper Output Neutralization for Logs",
+    "description": "The product constructs a log message from exter..."
+  },
+  {
+    "id": "CWE-1173",
+    "name": "Improper Use of Validation Framework",
+    "description": "The product does not use, or incorrectly uses, ..."
+  },
+  {
+    "id": "CWE-1174",
+    "name": "ASP.NET Misconfiguration: Improper Model Validation",
+    "description": "The ASP.NET application does not use, or incorr..."
+  },
+  {
+    "id": "CWE-1176",
+    "name": "Inefficient CPU Computation",
+    "description": "The product performs CPU computations using alg..."
+  },
+  {
+    "id": "CWE-1177",
+    "name": "Use of Prohibited Code",
+    "description": "The product uses a function, library, or third ..."
+  },
+  {
+    "id": "CWE-118",
+    "name": "Incorrect Access of Indexable Resource ('Range Error')",
+    "description": "The product does not restrict or incorrectly re..."
+  },
+  {
+    "id": "CWE-1188",
+    "name": "Initialization of a Resource with an Insecure Default",
+    "description": "The product initializes or sets a resource with..."
+  },
+  {
+    "id": "CWE-1189",
+    "name": "Improper Isolation of Shared Resources on System-on-a-Chip (SoC)",
+    "description": "The System-On-a-Chip (SoC) does not properly is..."
+  },
+  {
+    "id": "CWE-119",
+    "name": "Improper Restriction of Operations within the Bounds of a Memory Buffer",
+    "description": "The product performs operations on a memory buf..."
+  },
+  {
+    "id": "CWE-1190",
+    "name": "DMA Device Enabled Too Early in Boot Phase",
+    "description": "The product enables a Direct Memory Access (DMA..."
+  },
+  {
+    "id": "CWE-1191",
+    "name": "On-Chip Debug and Test Interface With Improper Access Control",
+    "description": "The chip does not implement or does not correct..."
+  },
+  {
+    "id": "CWE-1192",
+    "name": "Improper Identifier for IP Block used in System-On-Chip (SOC)",
+    "description": "The System-on-Chip (SoC) does not have unique, ..."
+  },
+  {
+    "id": "CWE-1193",
+    "name": "Power-On of Untrusted Execution Core Before Enabling Fabric Access Control",
+    "description": "The product enables components that contain unt..."
+  },
+  {
+    "id": "CWE-12",
+    "name": "ASP.NET Misconfiguration: Missing Custom Error Page",
+    "description": "An ASP .NET application must enable custom erro..."
+  },
+  {
+    "id": "CWE-120",
+    "name": "Buffer Copy without Checking Size of Input ('Classic Buffer Overflow')",
+    "description": "The product copies an input buffer to an output..."
+  },
+  {
+    "id": "CWE-1204",
+    "name": "Generation of Weak Initialization Vector (IV)",
+    "description": "The product uses a cryptographic primitive that..."
+  },
+  {
+    "id": "CWE-1209",
+    "name": "Failure to Disable Reserved Bits",
+    "description": "The reserved bits in a hardware design are not ..."
+  },
+  {
+    "id": "CWE-121",
+    "name": "Stack-based Buffer Overflow",
+    "description": "A stack-based buffer overflow condition is a co..."
+  },
+  {
+    "id": "CWE-122",
+    "name": "Heap-based Buffer Overflow",
+    "description": "A heap overflow condition is a buffer overflow,..."
+  },
+  {
+    "id": "CWE-1220",
+    "name": "Insufficient Granularity of Access Control",
+    "description": "The product implements access controls via a po..."
+  },
+  {
+    "id": "CWE-1221",
+    "name": "Incorrect Register Defaults or Module Parameters",
+    "description": "Hardware description language code incorrectly ..."
+  },
+  {
+    "id": "CWE-1222",
+    "name": "Insufficient Granularity of Address Regions Protected by Register Locks",
+    "description": "The product defines a large address region prot..."
+  },
+  {
+    "id": "CWE-1223",
+    "name": "Race Condition for Write-Once Attributes",
+    "description": "A write-once register in hardware design is pro..."
+  },
+  {
+    "id": "CWE-1224",
+    "name": "Improper Restriction of Write-Once Bit Fields",
+    "description": "The hardware design control register \"sticky bi..."
+  },
+  {
+    "id": "CWE-1229",
+    "name": "Creation of Emergent Resource",
+    "description": "The product manages resources or behaves in a w..."
+  },
+  {
+    "id": "CWE-123",
+    "name": "Write-what-where Condition",
+    "description": "Any condition where the attacker has the abilit..."
+  },
+  {
+    "id": "CWE-1230",
+    "name": "Exposure of Sensitive Information Through Metadata",
+    "description": "The product prevents direct access to a resourc..."
+  },
+  {
+    "id": "CWE-1231",
+    "name": "Improper Prevention of Lock Bit Modification",
+    "description": "The product uses a trusted lock bit for restric..."
+  },
+  {
+    "id": "CWE-1232",
+    "name": "Improper Lock Behavior After Power State Transition",
+    "description": "Register lock bit protection disables changes t..."
+  },
+  {
+    "id": "CWE-1233",
+    "name": "Security-Sensitive Hardware Controls with Missing Lock Bit Protection",
+    "description": "The product uses a register lock bit protection..."
+  },
+  {
+    "id": "CWE-1234",
+    "name": "Hardware Internal or Debug Modes Allow Override of Locks",
+    "description": "System configuration protection may be bypassed..."
+  },
+  {
+    "id": "CWE-1235",
+    "name": "Incorrect Use of Autoboxing and Unboxing for Performance Critical Operations",
+    "description": "The code uses boxed primitives, which may intro..."
+  },
+  {
+    "id": "CWE-1236",
+    "name": "Improper Neutralization of Formula Elements in a CSV File",
+    "description": "The product saves user-provided information int..."
+  },
+  {
+    "id": "CWE-1239",
+    "name": "Improper Zeroization of Hardware Register",
+    "description": "The hardware product does not properly clear se..."
+  },
+  {
+    "id": "CWE-124",
+    "name": "Buffer Underwrite ('Buffer Underflow')",
+    "description": "The product writes to a buffer using an index o..."
+  },
+  {
+    "id": "CWE-1240",
+    "name": "Use of a Cryptographic Primitive with a Risky Implementation",
+    "description": "To fulfill the need for a cryptographic primiti..."
+  },
+  {
+    "id": "CWE-1241",
+    "name": "Use of Predictable Algorithm in Random Number Generator",
+    "description": "The device uses an algorithm that is predictabl..."
+  },
+  {
+    "id": "CWE-1242",
+    "name": "Inclusion of Undocumented Features or Chicken Bits",
+    "description": "The device includes chicken bits or undocumente..."
+  },
+  {
+    "id": "CWE-1243",
+    "name": "Sensitive Non-Volatile Information Not Protected During Debug",
+    "description": "Access to security-sensitive information stored..."
+  },
+  {
+    "id": "CWE-1244",
+    "name": "Internal Asset Exposed to Unsafe Debug Access Level or State",
+    "description": "The product uses physical debug or test interfa..."
+  },
+  {
+    "id": "CWE-1245",
+    "name": "Improper Finite State Machines (FSMs) in Hardware Logic",
+    "description": "Faulty finite state machines (FSMs) in the hard..."
+  },
+  {
+    "id": "CWE-1246",
+    "name": "Improper Write Handling in Limited-write Non-Volatile Memories",
+    "description": "The product does not implement or incorrectly i..."
+  },
+  {
+    "id": "CWE-1247",
+    "name": "Improper Protection Against Voltage and Clock Glitches",
+    "description": "The device does not contain or contains incorre..."
+  },
+  {
+    "id": "CWE-1248",
+    "name": "Semiconductor Defects in Hardware Logic with Security-Sensitive Implications",
+    "description": "The security-sensitive hardware module contains..."
+  },
+  {
+    "id": "CWE-1249",
+    "name": "Application-Level Admin Tool with Inconsistent View of Underlying Operating System",
+    "description": "The product provides an application for adminis..."
+  },
+  {
+    "id": "CWE-125",
+    "name": "Out-of-bounds Read",
+    "description": "The product reads data past the end, or before ..."
+  },
+  {
+    "id": "CWE-1250",
+    "name": "Improper Preservation of Consistency Between Independent Representations of Shared State",
+    "description": "The product has or supports multiple distribute..."
+  },
+  {
+    "id": "CWE-1251",
+    "name": "Mirrored Regions with Different Values",
+    "description": "The product's architecture mirrors regions with..."
+  },
+  {
+    "id": "CWE-1252",
+    "name": "CPU Hardware Not Configured to Support Exclusivity of Write and Execute Operations",
+    "description": "The CPU is not configured to provide hardware s..."
+  },
+  {
+    "id": "CWE-1253",
+    "name": "Incorrect Selection of Fuse Values",
+    "description": "The logic level used to set a system to a secur..."
+  },
+  {
+    "id": "CWE-1254",
+    "name": "Incorrect Comparison Logic Granularity",
+    "description": "The product's comparison logic is performed ove..."
+  },
+  {
+    "id": "CWE-1255",
+    "name": "Comparison Logic is Vulnerable to Power Side-Channel Attacks",
+    "description": "A device's real time power consumption may be m..."
+  },
+  {
+    "id": "CWE-1256",
+    "name": "Improper Restriction of Software Interfaces to Hardware Features",
+    "description": "The product provides software-controllable devi..."
+  },
+  {
+    "id": "CWE-1257",
+    "name": "Improper Access Control Applied to Mirrored or Aliased Memory Regions",
+    "description": "Aliased or mirrored memory regions in hardware ..."
+  },
+  {
+    "id": "CWE-1258",
+    "name": "Exposure of Sensitive System Information Due to Uncleared Debug Information",
+    "description": "The hardware does not fully clear security-sens..."
+  },
+  {
+    "id": "CWE-1259",
+    "name": "Improper Restriction of Security Token Assignment",
+    "description": "The System-On-A-Chip (SoC) implements a Securit..."
+  },
+  {
+    "id": "CWE-126",
+    "name": "Buffer Over-read",
+    "description": "The product reads from a buffer using buffer ac..."
+  },
+  {
+    "id": "CWE-1260",
+    "name": "Improper Handling of Overlap Between Protected Memory Ranges",
+    "description": "The product allows address regions to overlap, ..."
+  },
+  {
+    "id": "CWE-1261",
+    "name": "Improper Handling of Single Event Upsets",
+    "description": "The hardware logic does not effectively handle ..."
+  },
+  {
+    "id": "CWE-1262",
+    "name": "Improper Access Control for Register Interface",
+    "description": "The product uses memory-mapped I/O registers th..."
+  },
+  {
+    "id": "CWE-1263",
+    "name": "Improper Physical Access Control",
+    "description": "The product is designed with access restricted ..."
+  },
+  {
+    "id": "CWE-1264",
+    "name": "Hardware Logic with Insecure De-Synchronization between Control and Data Channels",
+    "description": "The hardware logic for error handling and secur..."
+  },
+  {
+    "id": "CWE-1265",
+    "name": "Unintended Reentrant Invocation of Non-reentrant Code Via Nested Calls",
+    "description": "The product invokes code that is believed to be..."
+  },
+  {
+    "id": "CWE-1266",
+    "name": "Improper Scrubbing of Sensitive Data from Decommissioned Device",
+    "description": "The product does not properly provide a capabil..."
+  },
+  {
+    "id": "CWE-1267",
+    "name": "Policy Uses Obsolete Encoding",
+    "description": "The product uses an obsolete encoding mechanism..."
+  },
+  {
+    "id": "CWE-1268",
+    "name": "Policy Privileges are not Assigned Consistently Between Control and Data Agents",
+    "description": "The product's hardware-enforced access control ..."
+  },
+  {
+    "id": "CWE-1269",
+    "name": "Product Released in Non-Release Configuration",
+    "description": "The product released to market is released in p..."
+  },
+  {
+    "id": "CWE-127",
+    "name": "Buffer Under-read",
+    "description": "The product reads from a buffer using buffer ac..."
+  },
+  {
+    "id": "CWE-1270",
+    "name": "Generation of Incorrect Security Tokens",
+    "description": "The product implements a Security Token mechani..."
+  },
+  {
+    "id": "CWE-1271",
+    "name": "Uninitialized Value on Reset for Registers Holding Security Settings",
+    "description": "Security-critical logic is not set to a known v..."
+  },
+  {
+    "id": "CWE-1272",
+    "name": "Sensitive Information Uncleared Before Debug/Power State Transition",
+    "description": "The product performs a power or debug state tra..."
+  },
+  {
+    "id": "CWE-1273",
+    "name": "Device Unlock Credential Sharing",
+    "description": "The credentials necessary for unlocking a devic..."
+  },
+  {
+    "id": "CWE-1274",
+    "name": "Improper Access Control for Volatile Memory Containing Boot Code",
+    "description": "The product conducts a secure-boot process that..."
+  },
+  {
+    "id": "CWE-1275",
+    "name": "Sensitive Cookie with Improper SameSite Attribute",
+    "description": "The SameSite attribute for sensitive cookies is..."
+  },
+  {
+    "id": "CWE-1276",
+    "name": "Hardware Child Block Incorrectly Connected to Parent System",
+    "description": "Signals between a hardware IP and the parent sy..."
+  },
+  {
+    "id": "CWE-1277",
+    "name": "Firmware Not Updateable",
+    "description": "The product does not provide its users with the..."
+  },
+  {
+    "id": "CWE-1278",
+    "name": "Missing Protection Against Hardware Reverse Engineering Using Integrated Circuit (IC) Imaging Techniques",
+    "description": "Information stored in hardware may be recovered..."
+  },
+  {
+    "id": "CWE-1279",
+    "name": "Cryptographic Operations are run Before Supporting Units are Ready",
+    "description": "Performing cryptographic operations without ens..."
+  },
+  {
+    "id": "CWE-128",
+    "name": "Wrap-around Error",
+    "description": "Wrap around errors occur whenever a value is in..."
+  },
+  {
+    "id": "CWE-1280",
+    "name": "Access Control Check Implemented After Asset is Accessed",
+    "description": "A product's hardware-based access control check..."
+  },
+  {
+    "id": "CWE-1281",
+    "name": "Sequence of Processor Instructions Leads to Unexpected Behavior",
+    "description": "Specific combinations of processor instructions..."
+  },
+  {
+    "id": "CWE-1282",
+    "name": "Assumed-Immutable Data is Stored in Writable Memory",
+    "description": "Immutable data, such as a first-stage bootloade..."
+  },
+  {
+    "id": "CWE-1283",
+    "name": "Mutable Attestation or Measurement Reporting Data",
+    "description": "The register contents used for attestation or m..."
+  },
+  {
+    "id": "CWE-1284",
+    "name": "Improper Validation of Specified Quantity in Input",
+    "description": "The product receives input that is expected to ..."
+  },
+  {
+    "id": "CWE-1285",
+    "name": "Improper Validation of Specified Index, Position, or Offset in Input",
+    "description": "The product receives input that is expected to ..."
+  },
+  {
+    "id": "CWE-1286",
+    "name": "Improper Validation of Syntactic Correctness of Input",
+    "description": "The product receives input that is expected to ..."
+  },
+  {
+    "id": "CWE-1287",
+    "name": "Improper Validation of Specified Type of Input",
+    "description": "The product receives input that is expected to ..."
+  },
+  {
+    "id": "CWE-1288",
+    "name": "Improper Validation of Consistency within Input",
+    "description": "The product receives a complex input with multi..."
+  },
+  {
+    "id": "CWE-1289",
+    "name": "Improper Validation of Unsafe Equivalence in Input",
+    "description": "The product receives an input value that is use..."
+  },
+  {
+    "id": "CWE-129",
+    "name": "Improper Validation of Array Index",
+    "description": "The product uses untrusted input when calculati..."
+  },
+  {
+    "id": "CWE-1290",
+    "name": "Incorrect Decoding of Security Identifiers",
+    "description": "The product implements a decoding mechanism to ..."
+  },
+  {
+    "id": "CWE-1291",
+    "name": "Public Key Re-Use for Signing both Debug and Production Code",
+    "description": "The same public key is used for signing both de..."
+  },
+  {
+    "id": "CWE-1292",
+    "name": "Incorrect Conversion of Security Identifiers",
+    "description": "The product implements a conversion mechanism t..."
+  },
+  {
+    "id": "CWE-1293",
+    "name": "Missing Source Correlation of Multiple Independent Data",
+    "description": "The product relies on one source of data, preve..."
+  },
+  {
+    "id": "CWE-1294",
+    "name": "Insecure Security Identifier Mechanism",
+    "description": "The System-on-Chip (SoC) implements a Security ..."
+  },
+  {
+    "id": "CWE-1295",
+    "name": "Debug Messages Revealing Unnecessary Information",
+    "description": "The product fails to adequately prevent the rev..."
+  },
+  {
+    "id": "CWE-1296",
+    "name": "Incorrect Chaining or Granularity of Debug Components",
+    "description": "The product's debug components contain incorrec..."
+  },
+  {
+    "id": "CWE-1297",
+    "name": "Unprotected Confidential Information on Device is Accessible by OSAT Vendors",
+    "description": "The product does not adequately protect confide..."
+  },
+  {
+    "id": "CWE-1298",
+    "name": "Hardware Logic Contains Race Conditions",
+    "description": "A race condition in the hardware logic results ..."
+  },
+  {
+    "id": "CWE-1299",
+    "name": "Missing Protection Mechanism for Alternate Hardware Interface",
+    "description": "The lack of protections on alternate paths to a..."
+  },
+  {
+    "id": "CWE-13",
+    "name": "ASP.NET Misconfiguration: Password in Configuration File",
+    "description": "Storing a plaintext password in a configuration..."
+  },
+  {
+    "id": "CWE-130",
+    "name": "Improper Handling of Length Parameter Inconsistency",
+    "description": "The product parses a formatted message or struc..."
+  },
+  {
+    "id": "CWE-1300",
+    "name": "Improper Protection of Physical Side Channels",
+    "description": "The device does not contain sufficient protecti..."
+  },
+  {
+    "id": "CWE-1301",
+    "name": "Insufficient or Incomplete Data Removal within Hardware Component",
+    "description": "The product's data removal process does not com..."
+  },
+  {
+    "id": "CWE-1302",
+    "name": "Missing Source Identifier in Entity Transactions on a System-On-Chip (SOC)",
+    "description": "The product implements a security identifier me..."
+  },
+  {
+    "id": "CWE-1303",
+    "name": "Non-Transparent Sharing of Microarchitectural Resources",
+    "description": "Hardware structures shared across execution con..."
+  },
+  {
+    "id": "CWE-1304",
+    "name": "Improperly Preserved Integrity of Hardware Configuration State During a Power Save/Restore Operation",
+    "description": "The product performs a power save/restore opera..."
+  },
+  {
+    "id": "CWE-131",
+    "name": "Incorrect Calculation of Buffer Size",
+    "description": "The product does not correctly calculate the si..."
+  },
+  {
+    "id": "CWE-1310",
+    "name": "Missing Ability to Patch ROM Code",
+    "description": "Missing an ability to patch ROM code may leave ..."
+  },
+  {
+    "id": "CWE-1311",
+    "name": "Improper Translation of Security Attributes by Fabric Bridge",
+    "description": "The bridge incorrectly translates security attr..."
+  },
+  {
+    "id": "CWE-1312",
+    "name": "Missing Protection for Mirrored Regions in On-Chip Fabric Firewall",
+    "description": "The firewall in an on-chip fabric protects the ..."
+  },
+  {
+    "id": "CWE-1313",
+    "name": "Hardware Allows Activation of Test or Debug Logic at Runtime",
+    "description": "During runtime, the hardware allows for test or..."
+  },
+  {
+    "id": "CWE-1314",
+    "name": "Missing Write Protection for Parametric Data Values",
+    "description": "The device does not write-protect the parametri..."
+  },
+  {
+    "id": "CWE-1315",
+    "name": "Improper Setting of Bus Controlling Capability in Fabric End-point",
+    "description": "The bus controller enables bits in the fabric e..."
+  },
+  {
+    "id": "CWE-1316",
+    "name": "Fabric-Address Map Allows Programming of Unwarranted Overlaps of Protected and Unprotected Ranges",
+    "description": "The address map of the on-chip fabric has prote..."
+  },
+  {
+    "id": "CWE-1317",
+    "name": "Improper Access Control in Fabric Bridge",
+    "description": "The product uses a fabric bridge for transactio..."
+  },
+  {
+    "id": "CWE-1318",
+    "name": "Missing Support for Security Features in On-chip Fabrics or Buses",
+    "description": "On-chip fabrics or buses either do not support ..."
+  },
+  {
+    "id": "CWE-1319",
+    "name": "Improper Protection against Electromagnetic Fault Injection (EM-FI)",
+    "description": "The device is susceptible to electromagnetic fa..."
+  },
+  {
+    "id": "CWE-1320",
+    "name": "Improper Protection for Outbound Error Messages and Alert Signals",
+    "description": "Untrusted agents can disable alerts about signa..."
+  },
+  {
+    "id": "CWE-1321",
+    "name": "Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution')",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-1322",
+    "name": "Use of Blocking Code in Single-threaded, Non-blocking Context",
+    "description": "The product uses a non-blocking model that reli..."
+  },
+  {
+    "id": "CWE-1323",
+    "name": "Improper Management of Sensitive Trace Data",
+    "description": "Trace data collected from several sources on th..."
+  },
+  {
+    "id": "CWE-1325",
+    "name": "Improperly Controlled Sequential Memory Allocation",
+    "description": "The product manages a group of objects or resou..."
+  },
+  {
+    "id": "CWE-1326",
+    "name": "Missing Immutable Root of Trust in Hardware",
+    "description": "A missing immutable root of trust in the hardwa..."
+  },
+  {
+    "id": "CWE-1327",
+    "name": "Binding to an Unrestricted IP Address",
+    "description": "The product assigns the address 0.0.0.0 for a d..."
+  },
+  {
+    "id": "CWE-1328",
+    "name": "Security Version Number Mutable to Older Versions",
+    "description": "Security-version number in hardware is mutable,..."
+  },
+  {
+    "id": "CWE-1329",
+    "name": "Reliance on Component That is Not Updateable",
+    "description": "The product contains a component that cannot be..."
+  },
+  {
+    "id": "CWE-1330",
+    "name": "Remanent Data Readable after Memory Erase",
+    "description": "Confidential information stored in memory circu..."
+  },
+  {
+    "id": "CWE-1331",
+    "name": "Improper Isolation of Shared Resources in Network On Chip (NoC)",
+    "description": "The Network On Chip (NoC) does not isolate or i..."
+  },
+  {
+    "id": "CWE-1332",
+    "name": "Improper Handling of Faults that Lead to Instruction Skips",
+    "description": "The device is missing or incorrectly implements..."
+  },
+  {
+    "id": "CWE-1333",
+    "name": "Inefficient Regular Expression Complexity",
+    "description": "The product uses a regular expression with a wo..."
+  },
+  {
+    "id": "CWE-1334",
+    "name": "Unauthorized Error Injection Can Degrade Hardware Redundancy",
+    "description": "An unauthorized agent can inject errors into a ..."
+  },
+  {
+    "id": "CWE-1335",
+    "name": "Incorrect Bitwise Shift of Integer",
+    "description": "An integer value is specified to be shifted by ..."
+  },
+  {
+    "id": "CWE-1336",
+    "name": "Improper Neutralization of Special Elements Used in a Template Engine",
+    "description": "The product uses a template engine to insert or..."
+  },
+  {
+    "id": "CWE-1338",
+    "name": "Improper Protections Against Hardware Overheating",
+    "description": "A hardware device is missing or has inadequate ..."
+  },
+  {
+    "id": "CWE-1339",
+    "name": "Insufficient Precision or Accuracy of a Real Number",
+    "description": "The product processes a real number with an imp..."
+  },
+  {
+    "id": "CWE-134",
+    "name": "Use of Externally-Controlled Format String",
+    "description": "The product uses a function that accepts a form..."
+  },
+  {
+    "id": "CWE-1341",
+    "name": "Multiple Releases of Same Resource or Handle",
+    "description": "The product attempts to close or release a reso..."
+  },
+  {
+    "id": "CWE-1342",
+    "name": "Information Exposure through Microarchitectural State after Transient Execution",
+    "description": "The processor does not properly clear microarch..."
+  },
+  {
+    "id": "CWE-135",
+    "name": "Incorrect Calculation of Multi-Byte String Length",
+    "description": "The product does not correctly calculate the le..."
+  },
+  {
+    "id": "CWE-1351",
+    "name": "Improper Handling of Hardware Behavior in Exceptionally Cold Environments",
+    "description": "A hardware device, or the firmware running on i..."
+  },
+  {
+    "id": "CWE-1357",
+    "name": "Reliance on Insufficiently Trustworthy Component",
+    "description": "The product is built from multiple separate com..."
+  },
+  {
+    "id": "CWE-138",
+    "name": "Improper Neutralization of Special Elements",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-1384",
+    "name": "Improper Handling of Physical or Environmental Conditions",
+    "description": "The product does not properly handle unexpected..."
+  },
+  {
+    "id": "CWE-1385",
+    "name": "Missing Origin Validation in WebSockets",
+    "description": "The product uses a WebSocket, but it does not p..."
+  },
+  {
+    "id": "CWE-1386",
+    "name": "Insecure Operation on Windows Junction / Mount Point",
+    "description": "The product opens a file or directory, but it d..."
+  },
+  {
+    "id": "CWE-1389",
+    "name": "Incorrect Parsing of Numbers with Different Radices",
+    "description": "The product parses numeric input assuming base ..."
+  },
+  {
+    "id": "CWE-1390",
+    "name": "Weak Authentication",
+    "description": "The product uses an authentication mechanism to..."
+  },
+  {
+    "id": "CWE-1391",
+    "name": "Use of Weak Credentials",
+    "description": "The product uses weak credentials (such as a de..."
+  },
+  {
+    "id": "CWE-1392",
+    "name": "Use of Default Credentials",
+    "description": "The product uses default credentials (such as p..."
+  },
+  {
+    "id": "CWE-1393",
+    "name": "Use of Default Password",
+    "description": "The product uses default passwords for potentia..."
+  },
+  {
+    "id": "CWE-1394",
+    "name": "Use of Default Cryptographic Key",
+    "description": "The product uses a default cryptographic key fo..."
+  },
+  {
+    "id": "CWE-1395",
+    "name": "Dependency on Vulnerable Third-Party Component",
+    "description": "The product has a dependency on a third-party c..."
+  },
+  {
+    "id": "CWE-14",
+    "name": "Compiler Removal of Code to Clear Buffers",
+    "description": "Sensitive memory is cleared according to the so..."
+  },
+  {
+    "id": "CWE-140",
+    "name": "Improper Neutralization of Delimiters",
+    "description": "The product does not neutralize or incorrectly ..."
+  },
+  {
+    "id": "CWE-141",
+    "name": "Improper Neutralization of Parameter/Argument Delimiters",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-1419",
+    "name": "Incorrect Initialization of Resource",
+    "description": "The product attempts to initialize a resource b..."
+  },
+  {
+    "id": "CWE-142",
+    "name": "Improper Neutralization of Value Delimiters",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-1420",
+    "name": "Exposure of Sensitive Information during Transient Execution",
+    "description": "A processor event or prediction may allow incor..."
+  },
+  {
+    "id": "CWE-1421",
+    "name": "Exposure of Sensitive Information in Shared Microarchitectural Structures during Transient Execution",
+    "description": "A processor event may allow transient operation..."
+  },
+  {
+    "id": "CWE-1422",
+    "name": "Exposure of Sensitive Information caused by Incorrect Data Forwarding during Transient Execution",
+    "description": "A processor event or prediction may allow incor..."
+  },
+  {
+    "id": "CWE-1423",
+    "name": "Exposure of Sensitive Information caused by Shared Microarchitectural Predictor State that Influences Transient Execution",
+    "description": "Shared microarchitectural predictor state may a..."
+  },
+  {
+    "id": "CWE-1426",
+    "name": "Improper Validation of Generative AI Output",
+    "description": "The product invokes a generative AI/ML componen..."
+  },
+  {
+    "id": "CWE-1427",
+    "name": "Improper Neutralization of Input Used for LLM Prompting",
+    "description": "The product uses externally-provided data to bu..."
+  },
+  {
+    "id": "CWE-1428",
+    "name": "Reliance on HTTP instead of HTTPS",
+    "description": "The product provides or relies on use of HTTP c..."
+  },
+  {
+    "id": "CWE-1429",
+    "name": "Missing Security-Relevant Feedback for Unexecuted Operations in Hardware Interface",
+    "description": "The product has a hardware interface that silen..."
+  },
+  {
+    "id": "CWE-143",
+    "name": "Improper Neutralization of Record Delimiters",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-1431",
+    "name": "Driving Intermediate Cryptographic State/Results to Hardware Module Outputs",
+    "description": "The product uses a hardware module implementing..."
+  },
+  {
+    "id": "CWE-1434",
+    "name": "Insecure Setting of Generative AI/ML Model Inference Parameters",
+    "description": "The product has a component that relies on a ge..."
+  },
+  {
+    "id": "CWE-144",
+    "name": "Improper Neutralization of Line Delimiters",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-145",
+    "name": "Improper Neutralization of Section Delimiters",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-146",
+    "name": "Improper Neutralization of Expression/Command Delimiters",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-147",
+    "name": "Improper Neutralization of Input Terminators",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-148",
+    "name": "Improper Neutralization of Input Leaders",
+    "description": "The product does not properly handle when a lea..."
+  },
+  {
+    "id": "CWE-149",
+    "name": "Improper Neutralization of Quoting Syntax",
+    "description": "Quotes injected into a product can be used to c..."
+  },
+  {
+    "id": "CWE-15",
+    "name": "External Control of System or Configuration Setting",
+    "description": "One or more system settings or configuration el..."
+  },
+  {
+    "id": "CWE-150",
+    "name": "Improper Neutralization of Escape, Meta, or Control Sequences",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-151",
+    "name": "Improper Neutralization of Comment Delimiters",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-152",
+    "name": "Improper Neutralization of Macro Symbols",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-153",
+    "name": "Improper Neutralization of Substitution Characters",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-154",
+    "name": "Improper Neutralization of Variable Name Delimiters",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-155",
+    "name": "Improper Neutralization of Wildcards or Matching Symbols",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-156",
+    "name": "Improper Neutralization of Whitespace",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-157",
+    "name": "Failure to Sanitize Paired Delimiters",
+    "description": "The product does not properly handle the charac..."
+  },
+  {
+    "id": "CWE-158",
+    "name": "Improper Neutralization of Null Byte or NUL Character",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-159",
+    "name": "Improper Handling of Invalid Use of Special Elements",
+    "description": "The product does not properly filter, remove, q..."
+  },
+  {
+    "id": "CWE-160",
+    "name": "Improper Neutralization of Leading Special Elements",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-161",
+    "name": "Improper Neutralization of Multiple Leading Special Elements",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-162",
+    "name": "Improper Neutralization of Trailing Special Elements",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-163",
+    "name": "Improper Neutralization of Multiple Trailing Special Elements",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-164",
+    "name": "Improper Neutralization of Internal Special Elements",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-165",
+    "name": "Improper Neutralization of Multiple Internal Special Elements",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-166",
+    "name": "Improper Handling of Missing Special Element",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-167",
+    "name": "Improper Handling of Additional Special Element",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-168",
+    "name": "Improper Handling of Inconsistent Special Elements",
+    "description": "The product does not properly handle input in w..."
+  },
+  {
+    "id": "CWE-170",
+    "name": "Improper Null Termination",
+    "description": "The product does not terminate or incorrectly t..."
+  },
+  {
+    "id": "CWE-172",
+    "name": "Encoding Error",
+    "description": "The product does not properly encode or decode ..."
+  },
+  {
+    "id": "CWE-173",
+    "name": "Improper Handling of Alternate Encoding",
+    "description": "The product does not properly handle when an in..."
+  },
+  {
+    "id": "CWE-174",
+    "name": "Double Decoding of the Same Data",
+    "description": "The product decodes the same input twice, which..."
+  },
+  {
+    "id": "CWE-175",
+    "name": "Improper Handling of Mixed Encoding",
+    "description": "The product does not properly handle when the s..."
+  },
+  {
+    "id": "CWE-176",
+    "name": "Improper Handling of Unicode Encoding",
+    "description": "The product does not properly handle when an in..."
+  },
+  {
+    "id": "CWE-177",
+    "name": "Improper Handling of URL Encoding (Hex Encoding)",
+    "description": "The product does not properly handle when all o..."
+  },
+  {
+    "id": "CWE-178",
+    "name": "Improper Handling of Case Sensitivity",
+    "description": "The product does not properly account for diffe..."
+  },
+  {
+    "id": "CWE-179",
+    "name": "Incorrect Behavior Order: Early Validation",
+    "description": "The product validates input before applying pro..."
+  },
+  {
+    "id": "CWE-180",
+    "name": "Incorrect Behavior Order: Validate Before Canonicalize",
+    "description": "The product validates input before it is canoni..."
+  },
+  {
+    "id": "CWE-181",
+    "name": "Incorrect Behavior Order: Validate Before Filter",
+    "description": "The product validates data before it has been f..."
+  },
+  {
+    "id": "CWE-182",
+    "name": "Collapse of Data into Unsafe Value",
+    "description": "The product filters data in a way that causes i..."
+  },
+  {
+    "id": "CWE-183",
+    "name": "Permissive List of Allowed Inputs",
+    "description": "The product implements a protection mechanism t..."
+  },
+  {
+    "id": "CWE-184",
+    "name": "Incomplete List of Disallowed Inputs",
+    "description": "The product implements a protection mechanism t..."
+  },
+  {
+    "id": "CWE-185",
+    "name": "Incorrect Regular Expression",
+    "description": "The product specifies a regular expression in a..."
+  },
+  {
+    "id": "CWE-186",
+    "name": "Overly Restrictive Regular Expression",
+    "description": "A regular expression is overly restrictive, whi..."
+  },
+  {
+    "id": "CWE-187",
+    "name": "Partial String Comparison",
+    "description": "The product performs a comparison that only exa..."
+  },
+  {
+    "id": "CWE-188",
+    "name": "Reliance on Data/Memory Layout",
+    "description": "The product makes invalid assumptions about how..."
+  },
+  {
+    "id": "CWE-190",
+    "name": "Integer Overflow or Wraparound",
+    "description": "The product performs a calculation that can pro..."
+  },
+  {
+    "id": "CWE-191",
+    "name": "Integer Underflow (Wrap or Wraparound)",
+    "description": "The product subtracts one value from another, s..."
+  },
+  {
+    "id": "CWE-192",
+    "name": "Integer Coercion Error",
+    "description": "Integer coercion refers to a set of flaws perta..."
+  },
+  {
+    "id": "CWE-193",
+    "name": "Off-by-one Error",
+    "description": "A product calculates or uses an incorrect maxim..."
+  },
+  {
+    "id": "CWE-194",
+    "name": "Unexpected Sign Extension",
+    "description": "The product performs an operation on a number t..."
+  },
+  {
+    "id": "CWE-195",
+    "name": "Signed to Unsigned Conversion Error",
+    "description": "The product uses a signed primitive and perform..."
+  },
+  {
+    "id": "CWE-196",
+    "name": "Unsigned to Signed Conversion Error",
+    "description": "The product uses an unsigned primitive and perf..."
+  },
+  {
+    "id": "CWE-197",
+    "name": "Numeric Truncation Error",
+    "description": "Truncation errors occur when a primitive is cas..."
+  },
+  {
+    "id": "CWE-198",
+    "name": "Use of Incorrect Byte Ordering",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-20",
+    "name": "Improper Input Validation",
+    "description": "The product receives input or data, but it does..."
+  },
+  {
+    "id": "CWE-200",
+    "name": "Exposure of Sensitive Information to an Unauthorized Actor",
+    "description": "The product exposes sensitive information to an..."
+  },
+  {
+    "id": "CWE-201",
+    "name": "Insertion of Sensitive Information Into Sent Data",
+    "description": "The code transmits data to another actor, but a..."
+  },
+  {
+    "id": "CWE-202",
+    "name": "Exposure of Sensitive Information Through Data Queries",
+    "description": "When trying to keep information confidential, a..."
+  },
+  {
+    "id": "CWE-203",
+    "name": "Observable Discrepancy",
+    "description": "The product behaves differently or sends differ..."
+  },
+  {
+    "id": "CWE-204",
+    "name": "Observable Response Discrepancy",
+    "description": "The product provides different responses to inc..."
+  },
+  {
+    "id": "CWE-205",
+    "name": "Observable Behavioral Discrepancy",
+    "description": "The product's behaviors indicate important diff..."
+  },
+  {
+    "id": "CWE-206",
+    "name": "Observable Internal Behavioral Discrepancy",
+    "description": "The product performs multiple behaviors that ar..."
+  },
+  {
+    "id": "CWE-207",
+    "name": "Observable Behavioral Discrepancy With Equivalent Products",
+    "description": "The product operates in an environment in which..."
+  },
+  {
+    "id": "CWE-208",
+    "name": "Observable Timing Discrepancy",
+    "description": "Two separate operations in a product require di..."
+  },
+  {
+    "id": "CWE-209",
+    "name": "Generation of Error Message Containing Sensitive Information",
+    "description": "The product generates an error message that inc..."
+  },
+  {
+    "id": "CWE-210",
+    "name": "Self-generated Error Message Containing Sensitive Information",
+    "description": "The product identifies an error condition and c..."
+  },
+  {
+    "id": "CWE-211",
+    "name": "Externally-Generated Error Message Containing Sensitive Information",
+    "description": "The product performs an operation that triggers..."
+  },
+  {
+    "id": "CWE-212",
+    "name": "Improper Removal of Sensitive Information Before Storage or Transfer",
+    "description": "The product stores, transfers, or shares a reso..."
+  },
+  {
+    "id": "CWE-213",
+    "name": "Exposure of Sensitive Information Due to Incompatible Policies",
+    "description": "The product's intended functionality exposes in..."
+  },
+  {
+    "id": "CWE-214",
+    "name": "Invocation of Process Using Visible Sensitive Information",
+    "description": "A process is invoked with sensitive command-lin..."
+  },
+  {
+    "id": "CWE-215",
+    "name": "Insertion of Sensitive Information Into Debugging Code",
+    "description": "The product inserts sensitive information into ..."
+  },
+  {
+    "id": "CWE-219",
+    "name": "Storage of File with Sensitive Data Under Web Root",
+    "description": "The product stores sensitive data under the web..."
+  },
+  {
+    "id": "CWE-22",
+    "name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-220",
+    "name": "Storage of File With Sensitive Data Under FTP Root",
+    "description": "The product stores sensitive data under the FTP..."
+  },
+  {
+    "id": "CWE-221",
+    "name": "Information Loss or Omission",
+    "description": "The product does not record, or improperly reco..."
+  },
+  {
+    "id": "CWE-222",
+    "name": "Truncation of Security-relevant Information",
+    "description": "The product truncates the display, recording, o..."
+  },
+  {
+    "id": "CWE-223",
+    "name": "Omission of Security-relevant Information",
+    "description": "The product does not record or display informat..."
+  },
+  {
+    "id": "CWE-224",
+    "name": "Obscured Security-relevant Information by Alternate Name",
+    "description": "The product records security-relevant informati..."
+  },
+  {
+    "id": "CWE-226",
+    "name": "Sensitive Information in Resource Not Removed Before Reuse",
+    "description": "The product releases a resource such as memory ..."
+  },
+  {
+    "id": "CWE-228",
+    "name": "Improper Handling of Syntactically Invalid Structure",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-229",
+    "name": "Improper Handling of Values",
+    "description": "The product does not properly handle when the e..."
+  },
+  {
+    "id": "CWE-23",
+    "name": "Relative Path Traversal",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-230",
+    "name": "Improper Handling of Missing Values",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-231",
+    "name": "Improper Handling of Extra Values",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-232",
+    "name": "Improper Handling of Undefined Values",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-233",
+    "name": "Improper Handling of Parameters",
+    "description": "The product does not properly handle when the e..."
+  },
+  {
+    "id": "CWE-234",
+    "name": "Failure to Handle Missing Parameter",
+    "description": "If too few arguments are sent to a function, th..."
+  },
+  {
+    "id": "CWE-235",
+    "name": "Improper Handling of Extra Parameters",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-236",
+    "name": "Improper Handling of Undefined Parameters",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-237",
+    "name": "Improper Handling of Structural Elements",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-238",
+    "name": "Improper Handling of Incomplete Structural Elements",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-239",
+    "name": "Failure to Handle Incomplete Element",
+    "description": "The product does not properly handle when a par..."
+  },
+  {
+    "id": "CWE-24",
+    "name": "Path Traversal: '../filedir'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-240",
+    "name": "Improper Handling of Inconsistent Structural Elements",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-241",
+    "name": "Improper Handling of Unexpected Data Type",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-242",
+    "name": "Use of Inherently Dangerous Function",
+    "description": "The product calls a function that can never be ..."
+  },
+  {
+    "id": "CWE-243",
+    "name": "Creation of chroot Jail Without Changing Working Directory",
+    "description": "The product uses the chroot() system call to cr..."
+  },
+  {
+    "id": "CWE-244",
+    "name": "Improper Clearing of Heap Memory Before Release ('Heap Inspection')",
+    "description": "Using realloc() to resize buffers that store se..."
+  },
+  {
+    "id": "CWE-245",
+    "name": "J2EE Bad Practices: Direct Management of Connections",
+    "description": "The J2EE application directly manages connectio..."
+  },
+  {
+    "id": "CWE-246",
+    "name": "J2EE Bad Practices: Direct Use of Sockets",
+    "description": "The J2EE application directly uses sockets inst..."
+  },
+  {
+    "id": "CWE-248",
+    "name": "Uncaught Exception",
+    "description": "An exception is thrown from a function, but it ..."
+  },
+  {
+    "id": "CWE-25",
+    "name": "Path Traversal: '/../filedir'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-250",
+    "name": "Execution with Unnecessary Privileges",
+    "description": "The product performs an operation at a privileg..."
+  },
+  {
+    "id": "CWE-252",
+    "name": "Unchecked Return Value",
+    "description": "The product does not check the return value fro..."
+  },
+  {
+    "id": "CWE-253",
+    "name": "Incorrect Check of Function Return Value",
+    "description": "The product incorrectly checks a return value f..."
+  },
+  {
+    "id": "CWE-256",
+    "name": "Plaintext Storage of a Password",
+    "description": "The product stores a password in plaintext with..."
+  },
+  {
+    "id": "CWE-257",
+    "name": "Storing Passwords in a Recoverable Format",
+    "description": "The storage of passwords in a recoverable forma..."
+  },
+  {
+    "id": "CWE-258",
+    "name": "Empty Password in Configuration File",
+    "description": "Using an empty string as a password is insecure."
+  },
+  {
+    "id": "CWE-259",
+    "name": "Use of Hard-coded Password",
+    "description": "The product contains a hard-coded password, whi..."
+  },
+  {
+    "id": "CWE-26",
+    "name": "Path Traversal: '/dir/../filename'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-260",
+    "name": "Password in Configuration File",
+    "description": "The product stores a password in a configuratio..."
+  },
+  {
+    "id": "CWE-261",
+    "name": "Weak Encoding for Password",
+    "description": "Obscuring a password with a trivial encoding do..."
+  },
+  {
+    "id": "CWE-262",
+    "name": "Not Using Password Aging",
+    "description": "The product does not have a mechanism in place ..."
+  },
+  {
+    "id": "CWE-263",
+    "name": "Password Aging with Long Expiration",
+    "description": "The product supports password aging, but the ex..."
+  },
+  {
+    "id": "CWE-266",
+    "name": "Incorrect Privilege Assignment",
+    "description": "A product incorrectly assigns a privilege to a ..."
+  },
+  {
+    "id": "CWE-267",
+    "name": "Privilege Defined With Unsafe Actions",
+    "description": "A particular privilege, role, capability, or ri..."
+  },
+  {
+    "id": "CWE-268",
+    "name": "Privilege Chaining",
+    "description": "Two distinct privileges, roles, capabilities, o..."
+  },
+  {
+    "id": "CWE-269",
+    "name": "Improper Privilege Management",
+    "description": "The product does not properly assign, modify, t..."
+  },
+  {
+    "id": "CWE-27",
+    "name": "Path Traversal: 'dir/../../filename'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-270",
+    "name": "Privilege Context Switching Error",
+    "description": "The product does not properly manage privileges..."
+  },
+  {
+    "id": "CWE-271",
+    "name": "Privilege Dropping / Lowering Errors",
+    "description": "The product does not drop privileges before pas..."
+  },
+  {
+    "id": "CWE-272",
+    "name": "Least Privilege Violation",
+    "description": "The elevated privilege level required to perfor..."
+  },
+  {
+    "id": "CWE-273",
+    "name": "Improper Check for Dropped Privileges",
+    "description": "The product attempts to drop privileges but doe..."
+  },
+  {
+    "id": "CWE-274",
+    "name": "Improper Handling of Insufficient Privileges",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-276",
+    "name": "Incorrect Default Permissions",
+    "description": "During installation, installed file permissions..."
+  },
+  {
+    "id": "CWE-277",
+    "name": "Insecure Inherited Permissions",
+    "description": "A product defines a set of insecure permissions..."
+  },
+  {
+    "id": "CWE-278",
+    "name": "Insecure Preserved Inherited Permissions",
+    "description": "A product inherits a set of insecure permission..."
+  },
+  {
+    "id": "CWE-279",
+    "name": "Incorrect Execution-Assigned Permissions",
+    "description": "While it is executing, the product sets the per..."
+  },
+  {
+    "id": "CWE-28",
+    "name": "Path Traversal: '..\\filedir'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-280",
+    "name": "Improper Handling of Insufficient Permissions or Privileges",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-281",
+    "name": "Improper Preservation of Permissions",
+    "description": "The product does not preserve permissions or in..."
+  },
+  {
+    "id": "CWE-282",
+    "name": "Improper Ownership Management",
+    "description": "The product assigns the wrong ownership, or doe..."
+  },
+  {
+    "id": "CWE-283",
+    "name": "Unverified Ownership",
+    "description": "The product does not properly verify that a cri..."
+  },
+  {
+    "id": "CWE-284",
+    "name": "Improper Access Control",
+    "description": "The product does not restrict or incorrectly re..."
+  },
+  {
+    "id": "CWE-285",
+    "name": "Improper Authorization",
+    "description": "The product does not perform or incorrectly per..."
+  },
+  {
+    "id": "CWE-286",
+    "name": "Incorrect User Management",
+    "description": "The product does not properly manage a user wit..."
+  },
+  {
+    "id": "CWE-287",
+    "name": "Improper Authentication",
+    "description": "When an actor claims to have a given identity, ..."
+  },
+  {
+    "id": "CWE-288",
+    "name": "Authentication Bypass Using an Alternate Path or Channel",
+    "description": "The product requires authentication, but the pr..."
+  },
+  {
+    "id": "CWE-289",
+    "name": "Authentication Bypass by Alternate Name",
+    "description": "The product performs authentication based on th..."
+  },
+  {
+    "id": "CWE-29",
+    "name": "Path Traversal: '\\..\\filename'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-290",
+    "name": "Authentication Bypass by Spoofing",
+    "description": "This attack-focused weakness is caused by incor..."
+  },
+  {
+    "id": "CWE-291",
+    "name": "Reliance on IP Address for Authentication",
+    "description": "The product uses an IP address for authentication."
+  },
+  {
+    "id": "CWE-293",
+    "name": "Using Referer Field for Authentication",
+    "description": "The referer field in HTTP requests can be easil..."
+  },
+  {
+    "id": "CWE-294",
+    "name": "Authentication Bypass by Capture-replay",
+    "description": "A capture-replay flaw exists when the design of..."
+  },
+  {
+    "id": "CWE-295",
+    "name": "Improper Certificate Validation",
+    "description": "The product does not validate, or incorrectly v..."
+  },
+  {
+    "id": "CWE-296",
+    "name": "Improper Following of a Certificate's Chain of Trust",
+    "description": "The product does not follow, or incorrectly fol..."
+  },
+  {
+    "id": "CWE-297",
+    "name": "Improper Validation of Certificate with Host Mismatch",
+    "description": "The product communicates with a host that provi..."
+  },
+  {
+    "id": "CWE-298",
+    "name": "Improper Validation of Certificate Expiration",
+    "description": "A certificate expiration is not validated or is..."
+  },
+  {
+    "id": "CWE-299",
+    "name": "Improper Check for Certificate Revocation",
+    "description": "The product does not check or incorrectly check..."
+  },
+  {
+    "id": "CWE-30",
+    "name": "Path Traversal: '\\dir\\..\\filename'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-300",
+    "name": "Channel Accessible by Non-Endpoint",
+    "description": "The product does not adequately verify the iden..."
+  },
+  {
+    "id": "CWE-301",
+    "name": "Reflection Attack in an Authentication Protocol",
+    "description": "Simple authentication protocols are subject to ..."
+  },
+  {
+    "id": "CWE-302",
+    "name": "Authentication Bypass by Assumed-Immutable Data",
+    "description": "The authentication scheme or implementation use..."
+  },
+  {
+    "id": "CWE-303",
+    "name": "Incorrect Implementation of Authentication Algorithm",
+    "description": "The requirements for the product dictate the us..."
+  },
+  {
+    "id": "CWE-304",
+    "name": "Missing Critical Step in Authentication",
+    "description": "The product implements an authentication techni..."
+  },
+  {
+    "id": "CWE-305",
+    "name": "Authentication Bypass by Primary Weakness",
+    "description": "The authentication algorithm is sound, but the ..."
+  },
+  {
+    "id": "CWE-306",
+    "name": "Missing Authentication for Critical Function",
+    "description": "The product does not perform any authentication..."
+  },
+  {
+    "id": "CWE-307",
+    "name": "Improper Restriction of Excessive Authentication Attempts",
+    "description": "The product does not implement sufficient measu..."
+  },
+  {
+    "id": "CWE-308",
+    "name": "Use of Single-factor Authentication",
+    "description": "The product uses an authentication algorithm th..."
+  },
+  {
+    "id": "CWE-309",
+    "name": "Use of Password System for Primary Authentication",
+    "description": "The use of password systems as the primary mean..."
+  },
+  {
+    "id": "CWE-31",
+    "name": "Path Traversal: 'dir\\..\\..\\filename'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-311",
+    "name": "Missing Encryption of Sensitive Data",
+    "description": "The product does not encrypt sensitive or criti..."
+  },
+  {
+    "id": "CWE-312",
+    "name": "Cleartext Storage of Sensitive Information",
+    "description": "The product stores sensitive information in cle..."
+  },
+  {
+    "id": "CWE-313",
+    "name": "Cleartext Storage in a File or on Disk",
+    "description": "The product stores sensitive information in cle..."
+  },
+  {
+    "id": "CWE-314",
+    "name": "Cleartext Storage in the Registry",
+    "description": "The product stores sensitive information in cle..."
+  },
+  {
+    "id": "CWE-315",
+    "name": "Cleartext Storage of Sensitive Information in a Cookie",
+    "description": "The product stores sensitive information in cle..."
+  },
+  {
+    "id": "CWE-316",
+    "name": "Cleartext Storage of Sensitive Information in Memory",
+    "description": "The product stores sensitive information in cle..."
+  },
+  {
+    "id": "CWE-317",
+    "name": "Cleartext Storage of Sensitive Information in GUI",
+    "description": "The product stores sensitive information in cle..."
+  },
+  {
+    "id": "CWE-318",
+    "name": "Cleartext Storage of Sensitive Information in Executable",
+    "description": "The product stores sensitive information in cle..."
+  },
+  {
+    "id": "CWE-319",
+    "name": "Cleartext Transmission of Sensitive Information",
+    "description": "The product transmits sensitive or security-cri..."
+  },
+  {
+    "id": "CWE-32",
+    "name": "Path Traversal: '...' (Triple Dot)",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-321",
+    "name": "Use of Hard-coded Cryptographic Key",
+    "description": "The product uses a hard-coded, unchangeable cry..."
+  },
+  {
+    "id": "CWE-322",
+    "name": "Key Exchange without Entity Authentication",
+    "description": "The product performs a key exchange with an act..."
+  },
+  {
+    "id": "CWE-323",
+    "name": "Reusing a Nonce, Key Pair in Encryption",
+    "description": "Nonces should be used for the present occasion ..."
+  },
+  {
+    "id": "CWE-324",
+    "name": "Use of a Key Past its Expiration Date",
+    "description": "The product uses a cryptographic key or passwor..."
+  },
+  {
+    "id": "CWE-325",
+    "name": "Missing Cryptographic Step",
+    "description": "The product does not implement a required step ..."
+  },
+  {
+    "id": "CWE-326",
+    "name": "Inadequate Encryption Strength",
+    "description": "The product stores or transmits sensitive data ..."
+  },
+  {
+    "id": "CWE-327",
+    "name": "Use of a Broken or Risky Cryptographic Algorithm",
+    "description": "The product uses a broken or risky cryptographi..."
+  },
+  {
+    "id": "CWE-328",
+    "name": "Use of Weak Hash",
+    "description": "The product uses an algorithm that produces a d..."
+  },
+  {
+    "id": "CWE-329",
+    "name": "Generation of Predictable IV with CBC Mode",
+    "description": "The product generates and uses a predictable in..."
+  },
+  {
+    "id": "CWE-33",
+    "name": "Path Traversal: '....' (Multiple Dot)",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-330",
+    "name": "Use of Insufficiently Random Values",
+    "description": "The product uses insufficiently random numbers ..."
+  },
+  {
+    "id": "CWE-331",
+    "name": "Insufficient Entropy",
+    "description": "The product uses an algorithm or scheme that pr..."
+  },
+  {
+    "id": "CWE-332",
+    "name": "Insufficient Entropy in PRNG",
+    "description": "The lack of entropy available for, or used by, ..."
+  },
+  {
+    "id": "CWE-333",
+    "name": "Improper Handling of Insufficient Entropy in TRNG",
+    "description": "True random number generators (TRNG) generally ..."
+  },
+  {
+    "id": "CWE-334",
+    "name": "Small Space of Random Values",
+    "description": "The number of possible random values is smaller..."
+  },
+  {
+    "id": "CWE-335",
+    "name": "Incorrect Usage of Seeds in Pseudo-Random Number Generator (PRNG)",
+    "description": "The product uses a Pseudo-Random Number Generat..."
+  },
+  {
+    "id": "CWE-336",
+    "name": "Same Seed in Pseudo-Random Number Generator (PRNG)",
+    "description": "A Pseudo-Random Number Generator (PRNG) uses th..."
+  },
+  {
+    "id": "CWE-337",
+    "name": "Predictable Seed in Pseudo-Random Number Generator (PRNG)",
+    "description": "A Pseudo-Random Number Generator (PRNG) is init..."
+  },
+  {
+    "id": "CWE-338",
+    "name": "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
+    "description": "The product uses a Pseudo-Random Number Generat..."
+  },
+  {
+    "id": "CWE-339",
+    "name": "Small Seed Space in PRNG",
+    "description": "A Pseudo-Random Number Generator (PRNG) uses a ..."
+  },
+  {
+    "id": "CWE-34",
+    "name": "Path Traversal: '....//'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-340",
+    "name": "Generation of Predictable Numbers or Identifiers",
+    "description": "The product uses a scheme that generates number..."
+  },
+  {
+    "id": "CWE-341",
+    "name": "Predictable from Observable State",
+    "description": "A number or object is predictable based on obse..."
+  },
+  {
+    "id": "CWE-342",
+    "name": "Predictable Exact Value from Previous Values",
+    "description": "An exact value or random number can be precisel..."
+  },
+  {
+    "id": "CWE-343",
+    "name": "Predictable Value Range from Previous Values",
+    "description": "The product's random number generator produces ..."
+  },
+  {
+    "id": "CWE-344",
+    "name": "Use of Invariant Value in Dynamically Changing Context",
+    "description": "The product uses a constant value, name, or ref..."
+  },
+  {
+    "id": "CWE-345",
+    "name": "Insufficient Verification of Data Authenticity",
+    "description": "The product does not sufficiently verify the or..."
+  },
+  {
+    "id": "CWE-346",
+    "name": "Origin Validation Error",
+    "description": "The product does not properly verify that the s..."
+  },
+  {
+    "id": "CWE-347",
+    "name": "Improper Verification of Cryptographic Signature",
+    "description": "The product does not verify, or incorrectly ver..."
+  },
+  {
+    "id": "CWE-348",
+    "name": "Use of Less Trusted Source",
+    "description": "The product has two different sources of the sa..."
+  },
+  {
+    "id": "CWE-349",
+    "name": "Acceptance of Extraneous Untrusted Data With Trusted Data",
+    "description": "The product, when processing trusted data, acce..."
+  },
+  {
+    "id": "CWE-35",
+    "name": "Path Traversal: '.../...//'",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-350",
+    "name": "Reliance on Reverse DNS Resolution for a Security-Critical Action",
+    "description": "The product performs reverse DNS resolution on ..."
+  },
+  {
+    "id": "CWE-351",
+    "name": "Insufficient Type Distinction",
+    "description": "The product does not properly distinguish betwe..."
+  },
+  {
+    "id": "CWE-352",
+    "name": "Cross-Site Request Forgery (CSRF)",
+    "description": "The web application does not, or cannot, suffic..."
+  },
+  {
+    "id": "CWE-353",
+    "name": "Missing Support for Integrity Check",
+    "description": "The product uses a transmission protocol that d..."
+  },
+  {
+    "id": "CWE-354",
+    "name": "Improper Validation of Integrity Check Value",
+    "description": "The product does not validate or incorrectly va..."
+  },
+  {
+    "id": "CWE-356",
+    "name": "Product UI does not Warn User of Unsafe Actions",
+    "description": "The product's user interface does not warn the ..."
+  },
+  {
+    "id": "CWE-357",
+    "name": "Insufficient UI Warning of Dangerous Operations",
+    "description": "The user interface provides a warning to a user..."
+  },
+  {
+    "id": "CWE-358",
+    "name": "Improperly Implemented Security Check for Standard",
+    "description": "The product does not implement or incorrectly i..."
+  },
+  {
+    "id": "CWE-359",
+    "name": "Exposure of Private Personal Information to an Unauthorized Actor",
+    "description": "The product does not properly prevent a person'..."
+  },
+  {
+    "id": "CWE-36",
+    "name": "Absolute Path Traversal",
+    "description": "The product uses external input to construct a ..."
+  },
+  {
+    "id": "CWE-360",
+    "name": "Trust of System Event Data",
+    "description": "Security based on event locations are insecure ..."
+  },
+  {
+    "id": "CWE-362",
+    "name": "Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')",
+    "description": "The product contains a concurrent code sequence..."
+  },
+  {
+    "id": "CWE-363",
+    "name": "Race Condition Enabling Link Following",
+    "description": "The product checks the status of a file or dire..."
+  },
+  {
+    "id": "CWE-364",
+    "name": "Signal Handler Race Condition",
+    "description": "The product uses a signal handler that introduc..."
+  },
+  {
+    "id": "CWE-366",
+    "name": "Race Condition within a Thread",
+    "description": "If two threads of execution use a resource simu..."
+  },
+  {
+    "id": "CWE-367",
+    "name": "Time-of-check Time-of-use (TOCTOU) Race Condition",
+    "description": "The product checks the state of a resource befo..."
+  },
+  {
+    "id": "CWE-368",
+    "name": "Context Switching Race Condition",
+    "description": "A product performs a series of non-atomic actio..."
+  },
+  {
+    "id": "CWE-369",
+    "name": "Divide By Zero",
+    "description": "The product divides a value by zero."
+  },
+  {
+    "id": "CWE-37",
+    "name": "Path Traversal: '/absolute/pathname/here'",
+    "description": "The product accepts input in the form of a slas..."
+  },
+  {
+    "id": "CWE-370",
+    "name": "Missing Check for Certificate Revocation after Initial Check",
+    "description": "The product does not check the revocation statu..."
+  },
+  {
+    "id": "CWE-372",
+    "name": "Incomplete Internal State Distinction",
+    "description": "The product does not properly determine which s..."
+  },
+  {
+    "id": "CWE-374",
+    "name": "Passing Mutable Objects to an Untrusted Method",
+    "description": "The product sends non-cloned mutable data as an..."
+  },
+  {
+    "id": "CWE-375",
+    "name": "Returning a Mutable Object to an Untrusted Caller",
+    "description": "Sending non-cloned mutable data as a return val..."
+  },
+  {
+    "id": "CWE-377",
+    "name": "Insecure Temporary File",
+    "description": "Creating and using insecure temporary files can..."
+  },
+  {
+    "id": "CWE-378",
+    "name": "Creation of Temporary File With Insecure Permissions",
+    "description": "Opening temporary files without appropriate mea..."
+  },
+  {
+    "id": "CWE-379",
+    "name": "Creation of Temporary File in Directory with Insecure Permissions",
+    "description": "The product creates a temporary file in a direc..."
+  },
+  {
+    "id": "CWE-38",
+    "name": "Path Traversal: '\\absolute\\pathname\\here'",
+    "description": "The product accepts input in the form of a back..."
+  },
+  {
+    "id": "CWE-382",
+    "name": "J2EE Bad Practices: Use of System.exit()",
+    "description": "A J2EE application uses System.exit(), which al..."
+  },
+  {
+    "id": "CWE-383",
+    "name": "J2EE Bad Practices: Direct Use of Threads",
+    "description": "Thread management in a Web application is forbi..."
+  },
+  {
+    "id": "CWE-384",
+    "name": "Session Fixation",
+    "description": "Authenticating a user, or otherwise establishin..."
+  },
+  {
+    "id": "CWE-385",
+    "name": "Covert Timing Channel",
+    "description": "Covert timing channels convey information by mo..."
+  },
+  {
+    "id": "CWE-386",
+    "name": "Symbolic Name not Mapping to Correct Object",
+    "description": "A constant symbolic reference to an object is u..."
+  },
+  {
+    "id": "CWE-39",
+    "name": "Path Traversal: 'C:dirname'",
+    "description": "The product accepts input that contains a drive..."
+  },
+  {
+    "id": "CWE-390",
+    "name": "Detection of Error Condition Without Action",
+    "description": "The product detects a specific error, but takes..."
+  },
+  {
+    "id": "CWE-392",
+    "name": "Missing Report of Error Condition",
+    "description": "The product encounters an error but does not pr..."
+  },
+  {
+    "id": "CWE-393",
+    "name": "Return of Wrong Status Code",
+    "description": "A function or operation returns an incorrect re..."
+  },
+  {
+    "id": "CWE-394",
+    "name": "Unexpected Status Code or Return Value",
+    "description": "The product does not properly check when a func..."
+  },
+  {
+    "id": "CWE-395",
+    "name": "Use of NullPointerException Catch to Detect NULL Pointer Dereference",
+    "description": "Catching NullPointerException should not be use..."
+  },
+  {
+    "id": "CWE-396",
+    "name": "Declaration of Catch for Generic Exception",
+    "description": "Catching overly broad exceptions promotes compl..."
+  },
+  {
+    "id": "CWE-397",
+    "name": "Declaration of Throws for Generic Exception",
+    "description": "The product throws or raises an overly broad ex..."
+  },
+  {
+    "id": "CWE-40",
+    "name": "Path Traversal: '\\\\UNC\\share\\name\\' (Windows UNC Share)",
+    "description": "The product accepts input that identifies a Win..."
+  },
+  {
+    "id": "CWE-400",
+    "name": "Uncontrolled Resource Consumption",
+    "description": "The product does not properly control the alloc..."
+  },
+  {
+    "id": "CWE-401",
+    "name": "Missing Release of Memory after Effective Lifetime",
+    "description": "The product does not sufficiently track and rel..."
+  },
+  {
+    "id": "CWE-402",
+    "name": "Transmission of Private Resources into a New Sphere ('Resource Leak')",
+    "description": "The product makes resources available to untrus..."
+  },
+  {
+    "id": "CWE-403",
+    "name": "Exposure of File Descriptor to Unintended Control Sphere ('File Descriptor Leak')",
+    "description": "A process does not close sensitive file descrip..."
+  },
+  {
+    "id": "CWE-404",
+    "name": "Improper Resource Shutdown or Release",
+    "description": "The product does not release or incorrectly rel..."
+  },
+  {
+    "id": "CWE-405",
+    "name": "Asymmetric Resource Consumption (Amplification)",
+    "description": "The product does not properly control situation..."
+  },
+  {
+    "id": "CWE-406",
+    "name": "Insufficient Control of Network Message Volume (Network Amplification)",
+    "description": "The product does not sufficiently monitor or co..."
+  },
+  {
+    "id": "CWE-407",
+    "name": "Inefficient Algorithmic Complexity",
+    "description": "An algorithm in a product has an inefficient wo..."
+  },
+  {
+    "id": "CWE-408",
+    "name": "Incorrect Behavior Order: Early Amplification",
+    "description": "The product allows an entity to perform a legit..."
+  },
+  {
+    "id": "CWE-409",
+    "name": "Improper Handling of Highly Compressed Data (Data Amplification)",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-41",
+    "name": "Improper Resolution of Path Equivalence",
+    "description": "The product is vulnerable to file system conten..."
+  },
+  {
+    "id": "CWE-410",
+    "name": "Insufficient Resource Pool",
+    "description": "The product's resource pool is not large enough..."
+  },
+  {
+    "id": "CWE-412",
+    "name": "Unrestricted Externally Accessible Lock",
+    "description": "The product properly checks for the existence o..."
+  },
+  {
+    "id": "CWE-413",
+    "name": "Improper Resource Locking",
+    "description": "The product does not lock or does not correctly..."
+  },
+  {
+    "id": "CWE-414",
+    "name": "Missing Lock Check",
+    "description": "A product does not check to see if a lock is pr..."
+  },
+  {
+    "id": "CWE-415",
+    "name": "Double Free",
+    "description": "The product calls free() twice on the same memo..."
+  },
+  {
+    "id": "CWE-416",
+    "name": "Use After Free",
+    "description": "The product reuses or references memory after i..."
+  },
+  {
+    "id": "CWE-419",
+    "name": "Unprotected Primary Channel",
+    "description": "The product uses a primary channel for administ..."
+  },
+  {
+    "id": "CWE-42",
+    "name": "Path Equivalence: 'filename.' (Trailing Dot)",
+    "description": "The product accepts path input in the form of t..."
+  },
+  {
+    "id": "CWE-420",
+    "name": "Unprotected Alternate Channel",
+    "description": "The product protects a primary channel, but it ..."
+  },
+  {
+    "id": "CWE-421",
+    "name": "Race Condition During Access to Alternate Channel",
+    "description": "The product opens an alternate channel to commu..."
+  },
+  {
+    "id": "CWE-422",
+    "name": "Unprotected Windows Messaging Channel ('Shatter')",
+    "description": "The product does not properly verify the source..."
+  },
+  {
+    "id": "CWE-424",
+    "name": "Improper Protection of Alternate Path",
+    "description": "The product does not sufficiently protect all p..."
+  },
+  {
+    "id": "CWE-425",
+    "name": "Direct Request ('Forced Browsing')",
+    "description": "The web application does not adequately enforce..."
+  },
+  {
+    "id": "CWE-426",
+    "name": "Untrusted Search Path",
+    "description": "The product searches for critical resources usi..."
+  },
+  {
+    "id": "CWE-427",
+    "name": "Uncontrolled Search Path Element",
+    "description": "The product uses a fixed or controlled search p..."
+  },
+  {
+    "id": "CWE-428",
+    "name": "Unquoted Search Path or Element",
+    "description": "The product uses a search path that contains an..."
+  },
+  {
+    "id": "CWE-43",
+    "name": "Path Equivalence: 'filename....' (Multiple Trailing Dot)",
+    "description": "The product accepts path input in the form of m..."
+  },
+  {
+    "id": "CWE-430",
+    "name": "Deployment of Wrong Handler",
+    "description": "The wrong \"handler\" is assigned to process an o..."
+  },
+  {
+    "id": "CWE-431",
+    "name": "Missing Handler",
+    "description": "A handler is not available or implemented."
+  },
+  {
+    "id": "CWE-432",
+    "name": "Dangerous Signal Handler not Disabled During Sensitive Operations",
+    "description": "The product uses a signal handler that shares s..."
+  },
+  {
+    "id": "CWE-433",
+    "name": "Unparsed Raw Web Content Delivery",
+    "description": "The product stores raw content or supporting co..."
+  },
+  {
+    "id": "CWE-434",
+    "name": "Unrestricted Upload of File with Dangerous Type",
+    "description": "The product allows the upload or transfer of da..."
+  },
+  {
+    "id": "CWE-435",
+    "name": "Improper Interaction Between Multiple Correctly-Behaving Entities",
+    "description": "An interaction error occurs when two entities h..."
+  },
+  {
+    "id": "CWE-436",
+    "name": "Interpretation Conflict",
+    "description": "Product A handles inputs or steps differently t..."
+  },
+  {
+    "id": "CWE-437",
+    "name": "Incomplete Model of Endpoint Features",
+    "description": "A product acts as an intermediary or monitor be..."
+  },
+  {
+    "id": "CWE-439",
+    "name": "Behavioral Change in New Version or Environment",
+    "description": "A's behavior or functionality changes with a ne..."
+  },
+  {
+    "id": "CWE-44",
+    "name": "Path Equivalence: 'file.name' (Internal Dot)",
+    "description": "The product accepts path input in the form of i..."
+  },
+  {
+    "id": "CWE-440",
+    "name": "Expected Behavior Violation",
+    "description": "A feature, API, or function does not perform ac..."
+  },
+  {
+    "id": "CWE-441",
+    "name": "Unintended Proxy or Intermediary ('Confused Deputy')",
+    "description": "The product receives a request, message, or dir..."
+  },
+  {
+    "id": "CWE-444",
+    "name": "Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling')",
+    "description": "The product acts as an intermediary HTTP agent ..."
+  },
+  {
+    "id": "CWE-446",
+    "name": "UI Discrepancy for Security Feature",
+    "description": "The user interface does not correctly enable or..."
+  },
+  {
+    "id": "CWE-447",
+    "name": "Unimplemented or Unsupported Feature in UI",
+    "description": "A UI function for a security feature appears to..."
+  },
+  {
+    "id": "CWE-448",
+    "name": "Obsolete Feature in UI",
+    "description": "A UI function is obsolete and the product does ..."
+  },
+  {
+    "id": "CWE-449",
+    "name": "The UI Performs the Wrong Action",
+    "description": "The UI performs the wrong action with respect t..."
+  },
+  {
+    "id": "CWE-45",
+    "name": "Path Equivalence: 'file...name' (Multiple Internal Dot)",
+    "description": "The product accepts path input in the form of m..."
+  },
+  {
+    "id": "CWE-450",
+    "name": "Multiple Interpretations of UI Input",
+    "description": "The UI has multiple interpretations of user inp..."
+  },
+  {
+    "id": "CWE-451",
+    "name": "User Interface (UI) Misrepresentation of Critical Information",
+    "description": "The user interface (UI) does not properly repre..."
+  },
+  {
+    "id": "CWE-453",
+    "name": "Insecure Default Variable Initialization",
+    "description": "The product, by default, initializes an interna..."
+  },
+  {
+    "id": "CWE-454",
+    "name": "External Initialization of Trusted Variables or Data Stores",
+    "description": "The product initializes critical internal varia..."
+  },
+  {
+    "id": "CWE-455",
+    "name": "Non-exit on Failed Initialization",
+    "description": "The product does not exit or otherwise modify i..."
+  },
+  {
+    "id": "CWE-456",
+    "name": "Missing Initialization of a Variable",
+    "description": "The product does not initialize critical variab..."
+  },
+  {
+    "id": "CWE-457",
+    "name": "Use of Uninitialized Variable",
+    "description": "The code uses a variable that has not been init..."
+  },
+  {
+    "id": "CWE-459",
+    "name": "Incomplete Cleanup",
+    "description": "The product does not properly \"clean up\" and re..."
+  },
+  {
+    "id": "CWE-46",
+    "name": "Path Equivalence: 'filename ' (Trailing Space)",
+    "description": "The product accepts path input in the form of t..."
+  },
+  {
+    "id": "CWE-460",
+    "name": "Improper Cleanup on Thrown Exception",
+    "description": "The product does not clean up its state or inco..."
+  },
+  {
+    "id": "CWE-462",
+    "name": "Duplicate Key in Associative List (Alist)",
+    "description": "Duplicate keys in associative lists can lead to..."
+  },
+  {
+    "id": "CWE-463",
+    "name": "Deletion of Data Structure Sentinel",
+    "description": "The accidental deletion of a data-structure sen..."
+  },
+  {
+    "id": "CWE-464",
+    "name": "Addition of Data Structure Sentinel",
+    "description": "The accidental addition of a data-structure sen..."
+  },
+  {
+    "id": "CWE-466",
+    "name": "Return of Pointer Value Outside of Expected Range",
+    "description": "A function can return a pointer to memory that ..."
+  },
+  {
+    "id": "CWE-467",
+    "name": "Use of sizeof() on a Pointer Type",
+    "description": "The code calls sizeof() on a pointer type, whic..."
+  },
+  {
+    "id": "CWE-468",
+    "name": "Incorrect Pointer Scaling",
+    "description": "In C and C++, one may often accidentally refer ..."
+  },
+  {
+    "id": "CWE-469",
+    "name": "Use of Pointer Subtraction to Determine Size",
+    "description": "The product subtracts one pointer from another ..."
+  },
+  {
+    "id": "CWE-47",
+    "name": "Path Equivalence: ' filename' (Leading Space)",
+    "description": "The product accepts path input in the form of l..."
+  },
+  {
+    "id": "CWE-470",
+    "name": "Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+    "description": "The product uses external input with reflection..."
+  },
+  {
+    "id": "CWE-471",
+    "name": "Modification of Assumed-Immutable Data (MAID)",
+    "description": "The product does not properly protect an assume..."
+  },
+  {
+    "id": "CWE-472",
+    "name": "External Control of Assumed-Immutable Web Parameter",
+    "description": "The web application does not sufficiently verif..."
+  },
+  {
+    "id": "CWE-473",
+    "name": "PHP External Variable Modification",
+    "description": "A PHP application does not properly protect aga..."
+  },
+  {
+    "id": "CWE-474",
+    "name": "Use of Function with Inconsistent Implementations",
+    "description": "The code uses a function that has inconsistent ..."
+  },
+  {
+    "id": "CWE-475",
+    "name": "Undefined Behavior for Input to API",
+    "description": "The behavior of this function is undefined unle..."
+  },
+  {
+    "id": "CWE-476",
+    "name": "NULL Pointer Dereference",
+    "description": "The product dereferences a pointer that it expe..."
+  },
+  {
+    "id": "CWE-477",
+    "name": "Use of Obsolete Function",
+    "description": "The code uses deprecated or obsolete functions,..."
+  },
+  {
+    "id": "CWE-478",
+    "name": "Missing Default Case in Multiple Condition Expression",
+    "description": "The code does not have a default case in an exp..."
+  },
+  {
+    "id": "CWE-479",
+    "name": "Signal Handler Use of a Non-reentrant Function",
+    "description": "The product defines a signal handler that calls..."
+  },
+  {
+    "id": "CWE-48",
+    "name": "Path Equivalence: 'file name' (Internal Whitespace)",
+    "description": "The product accepts path input in the form of i..."
+  },
+  {
+    "id": "CWE-480",
+    "name": "Use of Incorrect Operator",
+    "description": "The product accidentally uses the wrong operato..."
+  },
+  {
+    "id": "CWE-481",
+    "name": "Assigning instead of Comparing",
+    "description": "The code uses an operator for assignment when t..."
+  },
+  {
+    "id": "CWE-482",
+    "name": "Comparing instead of Assigning",
+    "description": "The code uses an operator for comparison when t..."
+  },
+  {
+    "id": "CWE-483",
+    "name": "Incorrect Block Delimitation",
+    "description": "The code does not explicitly delimit a block th..."
+  },
+  {
+    "id": "CWE-484",
+    "name": "Omitted Break Statement in Switch",
+    "description": "The product omits a break statement within a sw..."
+  },
+  {
+    "id": "CWE-486",
+    "name": "Comparison of Classes by Name",
+    "description": "The product compares classes by name, which can..."
+  },
+  {
+    "id": "CWE-487",
+    "name": "Reliance on Package-level Scope",
+    "description": "Java packages are not inherently closed; theref..."
+  },
+  {
+    "id": "CWE-488",
+    "name": "Exposure of Data Element to Wrong Session",
+    "description": "The product does not sufficiently enforce bound..."
+  },
+  {
+    "id": "CWE-489",
+    "name": "Active Debug Code",
+    "description": "The product is released with debugging code sti..."
+  },
+  {
+    "id": "CWE-49",
+    "name": "Path Equivalence: 'filename/' (Trailing Slash)",
+    "description": "The product accepts path input in the form of t..."
+  },
+  {
+    "id": "CWE-491",
+    "name": "Public cloneable() Method Without Final ('Object Hijack')",
+    "description": "A class has a cloneable() method that is not de..."
+  },
+  {
+    "id": "CWE-492",
+    "name": "Use of Inner Class Containing Sensitive Data",
+    "description": "Inner classes are translated into classes that ..."
+  },
+  {
+    "id": "CWE-493",
+    "name": "Critical Public Variable Without Final Modifier",
+    "description": "The product has a critical public variable that..."
+  },
+  {
+    "id": "CWE-494",
+    "name": "Download of Code Without Integrity Check",
+    "description": "The product downloads source code or an executa..."
+  },
+  {
+    "id": "CWE-495",
+    "name": "Private Data Structure Returned From A Public Method",
+    "description": "The product has a method that is declared publi..."
+  },
+  {
+    "id": "CWE-496",
+    "name": "Public Data Assigned to Private Array-Typed Field",
+    "description": "Assigning public data to a private array is equ..."
+  },
+  {
+    "id": "CWE-497",
+    "name": "Exposure of Sensitive System Information to an Unauthorized Control Sphere",
+    "description": "The product does not properly prevent sensitive..."
+  },
+  {
+    "id": "CWE-498",
+    "name": "Cloneable Class Containing Sensitive Information",
+    "description": "The code contains a class with sensitive data, ..."
+  },
+  {
+    "id": "CWE-499",
+    "name": "Serializable Class Containing Sensitive Data",
+    "description": "The code contains a class with sensitive data, ..."
+  },
+  {
+    "id": "CWE-5",
+    "name": "J2EE Misconfiguration: Data Transmission Without Encryption",
+    "description": "Information sent over a network can be compromi..."
+  },
+  {
+    "id": "CWE-50",
+    "name": "Path Equivalence: '//multiple/leading/slash'",
+    "description": "The product accepts path input in the form of m..."
+  },
+  {
+    "id": "CWE-500",
+    "name": "Public Static Field Not Marked Final",
+    "description": "An object contains a public static field that i..."
+  },
+  {
+    "id": "CWE-501",
+    "name": "Trust Boundary Violation",
+    "description": "The product mixes trusted and untrusted data in..."
+  },
+  {
+    "id": "CWE-502",
+    "name": "Deserialization of Untrusted Data",
+    "description": "The product deserializes untrusted data without..."
+  },
+  {
+    "id": "CWE-506",
+    "name": "Embedded Malicious Code",
+    "description": "The product contains code that appears to be ma..."
+  },
+  {
+    "id": "CWE-507",
+    "name": "Trojan Horse",
+    "description": "The product appears to contain benign or useful..."
+  },
+  {
+    "id": "CWE-508",
+    "name": "Non-Replicating Malicious Code",
+    "description": "Non-replicating malicious code only resides on ..."
+  },
+  {
+    "id": "CWE-509",
+    "name": "Replicating Malicious Code (Virus or Worm)",
+    "description": "Replicating malicious code, including viruses a..."
+  },
+  {
+    "id": "CWE-51",
+    "name": "Path Equivalence: '/multiple//internal/slash'",
+    "description": "The product accepts path input in the form of m..."
+  },
+  {
+    "id": "CWE-510",
+    "name": "Trapdoor",
+    "description": "A trapdoor is a hidden piece of code that respo..."
+  },
+  {
+    "id": "CWE-511",
+    "name": "Logic/Time Bomb",
+    "description": "The product contains code that is designed to d..."
+  },
+  {
+    "id": "CWE-512",
+    "name": "Spyware",
+    "description": "The product collects personally identifiable in..."
+  },
+  {
+    "id": "CWE-514",
+    "name": "Covert Channel",
+    "description": "A covert channel is a path that can be used to ..."
+  },
+  {
+    "id": "CWE-515",
+    "name": "Covert Storage Channel",
+    "description": "A covert storage channel transfers information ..."
+  },
+  {
+    "id": "CWE-52",
+    "name": "Path Equivalence: '/multiple/trailing/slash//'",
+    "description": "The product accepts path input in the form of m..."
+  },
+  {
+    "id": "CWE-520",
+    "name": ".NET Misconfiguration: Use of Impersonation",
+    "description": "Allowing a .NET application to run at potential..."
+  },
+  {
+    "id": "CWE-521",
+    "name": "Weak Password Requirements",
+    "description": "The product does not require that users should ..."
+  },
+  {
+    "id": "CWE-522",
+    "name": "Insufficiently Protected Credentials",
+    "description": "The product transmits or stores authentication ..."
+  },
+  {
+    "id": "CWE-523",
+    "name": "Unprotected Transport of Credentials",
+    "description": "Login pages do not use adequate measures to pro..."
+  },
+  {
+    "id": "CWE-524",
+    "name": "Use of Cache Containing Sensitive Information",
+    "description": "The code uses a cache that contains sensitive i..."
+  },
+  {
+    "id": "CWE-525",
+    "name": "Use of Web Browser Cache Containing Sensitive Information",
+    "description": "The web application does not use an appropriate..."
+  },
+  {
+    "id": "CWE-526",
+    "name": "Cleartext Storage of Sensitive Information in an Environment Variable",
+    "description": "The product uses an environment variable to sto..."
+  },
+  {
+    "id": "CWE-527",
+    "name": "Exposure of Version-Control Repository to an Unauthorized Control Sphere",
+    "description": "The product stores a CVS, git, or other reposit..."
+  },
+  {
+    "id": "CWE-528",
+    "name": "Exposure of Core Dump File to an Unauthorized Control Sphere",
+    "description": "The product generates a core dump file in a dir..."
+  },
+  {
+    "id": "CWE-529",
+    "name": "Exposure of Access Control List Files to an Unauthorized Control Sphere",
+    "description": "The product stores access control list files in..."
+  },
+  {
+    "id": "CWE-53",
+    "name": "Path Equivalence: '\\multiple\\\\internal\\backslash'",
+    "description": "The product accepts path input in the form of m..."
+  },
+  {
+    "id": "CWE-530",
+    "name": "Exposure of Backup File to an Unauthorized Control Sphere",
+    "description": "A backup file is stored in a directory or archi..."
+  },
+  {
+    "id": "CWE-531",
+    "name": "Inclusion of Sensitive Information in Test Code",
+    "description": "Accessible test applications can pose a variety..."
+  },
+  {
+    "id": "CWE-532",
+    "name": "Insertion of Sensitive Information into Log File",
+    "description": "The product writes sensitive information to a l..."
+  },
+  {
+    "id": "CWE-535",
+    "name": "Exposure of Information Through Shell Error Message",
+    "description": "A command shell error message indicates that th..."
+  },
+  {
+    "id": "CWE-536",
+    "name": "Servlet Runtime Error Message Containing Sensitive Information",
+    "description": "A servlet error message indicates that there ex..."
+  },
+  {
+    "id": "CWE-537",
+    "name": "Java Runtime Error Message Containing Sensitive Information",
+    "description": "In many cases, an attacker can leverage the con..."
+  },
+  {
+    "id": "CWE-538",
+    "name": "Insertion of Sensitive Information into Externally-Accessible File or Directory",
+    "description": "The product places sensitive information into f..."
+  },
+  {
+    "id": "CWE-539",
+    "name": "Use of Persistent Cookies Containing Sensitive Information",
+    "description": "The web application uses persistent cookies, bu..."
+  },
+  {
+    "id": "CWE-54",
+    "name": "Path Equivalence: 'filedir\\' (Trailing Backslash)",
+    "description": "The product accepts path input in the form of t..."
+  },
+  {
+    "id": "CWE-540",
+    "name": "Inclusion of Sensitive Information in Source Code",
+    "description": "Source code on a web server or repository often..."
+  },
+  {
+    "id": "CWE-541",
+    "name": "Inclusion of Sensitive Information in an Include File",
+    "description": "If an include file source is accessible, the fi..."
+  },
+  {
+    "id": "CWE-543",
+    "name": "Use of Singleton Pattern Without Synchronization in a Multithreaded Context",
+    "description": "The product uses the singleton pattern when cre..."
+  },
+  {
+    "id": "CWE-544",
+    "name": "Missing Standardized Error Handling Mechanism",
+    "description": "The product does not use a standardized method ..."
+  },
+  {
+    "id": "CWE-546",
+    "name": "Suspicious Comment",
+    "description": "The code contains comments that suggest the pre..."
+  },
+  {
+    "id": "CWE-547",
+    "name": "Use of Hard-coded, Security-relevant Constants",
+    "description": "The product uses hard-coded constants instead o..."
+  },
+  {
+    "id": "CWE-548",
+    "name": "Exposure of Information Through Directory Listing",
+    "description": "The product inappropriately exposes a directory..."
+  },
+  {
+    "id": "CWE-549",
+    "name": "Missing Password Field Masking",
+    "description": "The product does not mask passwords during entr..."
+  },
+  {
+    "id": "CWE-55",
+    "name": "Path Equivalence: '/./' (Single Dot Directory)",
+    "description": "The product accepts path input in the form of s..."
+  },
+  {
+    "id": "CWE-550",
+    "name": "Server-generated Error Message Containing Sensitive Information",
+    "description": "Certain conditions, such as network failure, wi..."
+  },
+  {
+    "id": "CWE-551",
+    "name": "Incorrect Behavior Order: Authorization Before Parsing and Canonicalization",
+    "description": "If a web server does not fully parse requested ..."
+  },
+  {
+    "id": "CWE-552",
+    "name": "Files or Directories Accessible to External Parties",
+    "description": "The product makes files or directories accessib..."
+  },
+  {
+    "id": "CWE-553",
+    "name": "Command Shell in Externally Accessible Directory",
+    "description": "A possible shell file exists in /cgi-bin/ or ot..."
+  },
+  {
+    "id": "CWE-554",
+    "name": "ASP.NET Misconfiguration: Not Using Input Validation Framework",
+    "description": "The ASP.NET application does not use an input v..."
+  },
+  {
+    "id": "CWE-555",
+    "name": "J2EE Misconfiguration: Plaintext Password in Configuration File",
+    "description": "The J2EE application stores a plaintext passwor..."
+  },
+  {
+    "id": "CWE-556",
+    "name": "ASP.NET Misconfiguration: Use of Identity Impersonation",
+    "description": "Configuring an ASP.NET application to run with ..."
+  },
+  {
+    "id": "CWE-558",
+    "name": "Use of getlogin() in Multithreaded Application",
+    "description": "The product uses the getlogin() function in a m..."
+  },
+  {
+    "id": "CWE-56",
+    "name": "Path Equivalence: 'filedir*' (Wildcard)",
+    "description": "The product accepts path input in the form of a..."
+  },
+  {
+    "id": "CWE-560",
+    "name": "Use of umask() with chmod-style Argument",
+    "description": "The product calls umask() with an incorrect arg..."
+  },
+  {
+    "id": "CWE-561",
+    "name": "Dead Code",
+    "description": "The product contains dead code, which can never..."
+  },
+  {
+    "id": "CWE-562",
+    "name": "Return of Stack Variable Address",
+    "description": "A function returns the address of a stack varia..."
+  },
+  {
+    "id": "CWE-563",
+    "name": "Assignment to Variable without Use",
+    "description": "The variable's value is assigned but never used..."
+  },
+  {
+    "id": "CWE-564",
+    "name": "SQL Injection: Hibernate",
+    "description": "Using Hibernate to execute a dynamic SQL statem..."
+  },
+  {
+    "id": "CWE-565",
+    "name": "Reliance on Cookies without Validation and Integrity Checking",
+    "description": "The product relies on the existence or values o..."
+  },
+  {
+    "id": "CWE-566",
+    "name": "Authorization Bypass Through User-Controlled SQL Primary Key",
+    "description": "The product uses a database table that includes..."
+  },
+  {
+    "id": "CWE-567",
+    "name": "Unsynchronized Access to Shared Data in a Multithreaded Context",
+    "description": "The product does not properly synchronize share..."
+  },
+  {
+    "id": "CWE-568",
+    "name": "finalize() Method Without super.finalize()",
+    "description": "The product contains a finalize() method that d..."
+  },
+  {
+    "id": "CWE-57",
+    "name": "Path Equivalence: 'fakedir/../realdir/filename'",
+    "description": "The product contains protection mechanisms to r..."
+  },
+  {
+    "id": "CWE-570",
+    "name": "Expression is Always False",
+    "description": "The product contains an expression that will al..."
+  },
+  {
+    "id": "CWE-571",
+    "name": "Expression is Always True",
+    "description": "The product contains an expression that will al..."
+  },
+  {
+    "id": "CWE-572",
+    "name": "Call to Thread run() instead of start()",
+    "description": "The product calls a thread's run() method inste..."
+  },
+  {
+    "id": "CWE-573",
+    "name": "Improper Following of Specification by Caller",
+    "description": "The product does not follow or incorrectly foll..."
+  },
+  {
+    "id": "CWE-574",
+    "name": "EJB Bad Practices: Use of Synchronization Primitives",
+    "description": "The product violates the Enterprise JavaBeans (..."
+  },
+  {
+    "id": "CWE-575",
+    "name": "EJB Bad Practices: Use of AWT Swing",
+    "description": "The product violates the Enterprise JavaBeans (..."
+  },
+  {
+    "id": "CWE-576",
+    "name": "EJB Bad Practices: Use of Java I/O",
+    "description": "The product violates the Enterprise JavaBeans (..."
+  },
+  {
+    "id": "CWE-577",
+    "name": "EJB Bad Practices: Use of Sockets",
+    "description": "The product violates the Enterprise JavaBeans (..."
+  },
+  {
+    "id": "CWE-578",
+    "name": "EJB Bad Practices: Use of Class Loader",
+    "description": "The product violates the Enterprise JavaBeans (..."
+  },
+  {
+    "id": "CWE-579",
+    "name": "J2EE Bad Practices: Non-serializable Object Stored in Session",
+    "description": "The product stores a non-serializable object as..."
+  },
+  {
+    "id": "CWE-58",
+    "name": "Path Equivalence: Windows 8.3 Filename",
+    "description": "The product contains a protection mechanism tha..."
+  },
+  {
+    "id": "CWE-580",
+    "name": "clone() Method Without super.clone()",
+    "description": "The product contains a clone() method that does..."
+  },
+  {
+    "id": "CWE-581",
+    "name": "Object Model Violation: Just One of Equals and Hashcode Defined",
+    "description": "The product does not maintain equal hashcodes f..."
+  },
+  {
+    "id": "CWE-582",
+    "name": "Array Declared Public, Final, and Static",
+    "description": "The product declares an array public, final, an..."
+  },
+  {
+    "id": "CWE-583",
+    "name": "finalize() Method Declared Public",
+    "description": "The product violates secure coding principles f..."
+  },
+  {
+    "id": "CWE-584",
+    "name": "Return Inside Finally Block",
+    "description": "The code has a return statement inside a finall..."
+  },
+  {
+    "id": "CWE-585",
+    "name": "Empty Synchronized Block",
+    "description": "The product contains an empty synchronized block."
+  },
+  {
+    "id": "CWE-586",
+    "name": "Explicit Call to Finalize()",
+    "description": "The product makes an explicit call to the final..."
+  },
+  {
+    "id": "CWE-587",
+    "name": "Assignment of a Fixed Address to a Pointer",
+    "description": "The product sets a pointer to a specific addres..."
+  },
+  {
+    "id": "CWE-588",
+    "name": "Attempt to Access Child of a Non-structure Pointer",
+    "description": "Casting a non-structure type to a structure typ..."
+  },
+  {
+    "id": "CWE-589",
+    "name": "Call to Non-ubiquitous API",
+    "description": "The product uses an API function that does not ..."
+  },
+  {
+    "id": "CWE-59",
+    "name": "Improper Link Resolution Before File Access ('Link Following')",
+    "description": "The product attempts to access a file based on ..."
+  },
+  {
+    "id": "CWE-590",
+    "name": "Free of Memory not on the Heap",
+    "description": "The product calls free() on a pointer to memory..."
+  },
+  {
+    "id": "CWE-591",
+    "name": "Sensitive Data Storage in Improperly Locked Memory",
+    "description": "The product stores sensitive data in memory tha..."
+  },
+  {
+    "id": "CWE-593",
+    "name": "Authentication Bypass: OpenSSL CTX Object Modified after SSL Objects are Created",
+    "description": "The product modifies the SSL context after conn..."
+  },
+  {
+    "id": "CWE-594",
+    "name": "J2EE Framework: Saving Unserializable Objects to Disk",
+    "description": "When the J2EE container attempts to write unser..."
+  },
+  {
+    "id": "CWE-595",
+    "name": "Comparison of Object References Instead of Object Contents",
+    "description": "The product compares object references instead ..."
+  },
+  {
+    "id": "CWE-597",
+    "name": "Use of Wrong Operator in String Comparison",
+    "description": "The product uses the wrong operator when compar..."
+  },
+  {
+    "id": "CWE-598",
+    "name": "Use of HTTP Request With Sensitive Query String",
+    "description": "The web application uses an HTTP method to proc..."
+  },
+  {
+    "id": "CWE-599",
+    "name": "Missing Validation of OpenSSL Certificate",
+    "description": "The product uses OpenSSL and trusts or uses a c..."
+  },
+  {
+    "id": "CWE-6",
+    "name": "J2EE Misconfiguration: Insufficient Session-ID Length",
+    "description": "The J2EE application is configured to use an in..."
+  },
+  {
+    "id": "CWE-600",
+    "name": "Uncaught Exception in Servlet",
+    "description": "The Servlet does not catch all exceptions, whic..."
+  },
+  {
+    "id": "CWE-601",
+    "name": "URL Redirection to Untrusted Site ('Open Redirect')",
+    "description": "The web application accepts a user-controlled i..."
+  },
+  {
+    "id": "CWE-602",
+    "name": "Client-Side Enforcement of Server-Side Security",
+    "description": "The product is composed of a server that relies..."
+  },
+  {
+    "id": "CWE-603",
+    "name": "Use of Client-Side Authentication",
+    "description": "A client/server product performs authentication..."
+  },
+  {
+    "id": "CWE-605",
+    "name": "Multiple Binds to the Same Port",
+    "description": "When multiple sockets are allowed to bind to th..."
+  },
+  {
+    "id": "CWE-606",
+    "name": "Unchecked Input for Loop Condition",
+    "description": "The product does not properly check inputs that..."
+  },
+  {
+    "id": "CWE-607",
+    "name": "Public Static Final Field References Mutable Object",
+    "description": "A public or protected static final field refere..."
+  },
+  {
+    "id": "CWE-608",
+    "name": "Struts: Non-private Field in ActionForm Class",
+    "description": "An ActionForm class contains a field that has n..."
+  },
+  {
+    "id": "CWE-609",
+    "name": "Double-Checked Locking",
+    "description": "The product uses double-checked locking to acce..."
+  },
+  {
+    "id": "CWE-61",
+    "name": "UNIX Symbolic Link (Symlink) Following",
+    "description": "The product, when opening a file or directory, ..."
+  },
+  {
+    "id": "CWE-610",
+    "name": "Externally Controlled Reference to a Resource in Another Sphere",
+    "description": "The product uses an externally controlled name ..."
+  },
+  {
+    "id": "CWE-611",
+    "name": "Improper Restriction of XML External Entity Reference",
+    "description": "The product processes an XML document that can ..."
+  },
+  {
+    "id": "CWE-612",
+    "name": "Improper Authorization of Index Containing Sensitive Information",
+    "description": "The product creates a search index of private o..."
+  },
+  {
+    "id": "CWE-613",
+    "name": "Insufficient Session Expiration",
+    "description": "According to WASC, \"Insufficient Session Expira..."
+  },
+  {
+    "id": "CWE-614",
+    "name": "Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+    "description": "The Secure attribute for sensitive cookies in H..."
+  },
+  {
+    "id": "CWE-615",
+    "name": "Inclusion of Sensitive Information in Source Code Comments",
+    "description": "While adding general comments is very useful, s..."
+  },
+  {
+    "id": "CWE-616",
+    "name": "Incomplete Identification of Uploaded File Variables (PHP)",
+    "description": "The PHP application uses an old method for proc..."
+  },
+  {
+    "id": "CWE-617",
+    "name": "Reachable Assertion",
+    "description": "The product contains an assert() or similar sta..."
+  },
+  {
+    "id": "CWE-618",
+    "name": "Exposed Unsafe ActiveX Method",
+    "description": "An ActiveX control is intended for use in a web..."
+  },
+  {
+    "id": "CWE-619",
+    "name": "Dangling Database Cursor ('Cursor Injection')",
+    "description": "If a database cursor is not closed properly, th..."
+  },
+  {
+    "id": "CWE-62",
+    "name": "UNIX Hard Link",
+    "description": "The product, when opening a file or directory, ..."
+  },
+  {
+    "id": "CWE-620",
+    "name": "Unverified Password Change",
+    "description": "When setting a new password for a user, the pro..."
+  },
+  {
+    "id": "CWE-621",
+    "name": "Variable Extraction Error",
+    "description": "The product uses external input to determine th..."
+  },
+  {
+    "id": "CWE-622",
+    "name": "Improper Validation of Function Hook Arguments",
+    "description": "The product adds hooks to user-accessible API f..."
+  },
+  {
+    "id": "CWE-623",
+    "name": "Unsafe ActiveX Control Marked Safe For Scripting",
+    "description": "An ActiveX control is intended for restricted u..."
+  },
+  {
+    "id": "CWE-624",
+    "name": "Executable Regular Expression Error",
+    "description": "The product uses a regular expression that eith..."
+  },
+  {
+    "id": "CWE-625",
+    "name": "Permissive Regular Expression",
+    "description": "The product uses a regular expression that does..."
+  },
+  {
+    "id": "CWE-626",
+    "name": "Null Byte Interaction Error (Poison Null Byte)",
+    "description": "The product does not properly handle null bytes..."
+  },
+  {
+    "id": "CWE-627",
+    "name": "Dynamic Variable Evaluation",
+    "description": "In a language where the user can influence the ..."
+  },
+  {
+    "id": "CWE-628",
+    "name": "Function Call with Incorrectly Specified Arguments",
+    "description": "The product calls a function, procedure, or rou..."
+  },
+  {
+    "id": "CWE-636",
+    "name": "Not Failing Securely ('Failing Open')",
+    "description": "When the product encounters an error condition ..."
+  },
+  {
+    "id": "CWE-637",
+    "name": "Unnecessary Complexity in Protection Mechanism (Not Using 'Economy of Mechanism')",
+    "description": "The product uses a more complex mechanism than ..."
+  },
+  {
+    "id": "CWE-638",
+    "name": "Not Using Complete Mediation",
+    "description": "The product does not perform access checks on a..."
+  },
+  {
+    "id": "CWE-639",
+    "name": "Authorization Bypass Through User-Controlled Key",
+    "description": "The system's authorization functionality does n..."
+  },
+  {
+    "id": "CWE-64",
+    "name": "Windows Shortcut Following (.LNK)",
+    "description": "The product, when opening a file or directory, ..."
+  },
+  {
+    "id": "CWE-640",
+    "name": "Weak Password Recovery Mechanism for Forgotten Password",
+    "description": "The product contains a mechanism for users to r..."
+  },
+  {
+    "id": "CWE-641",
+    "name": "Improper Restriction of Names for Files and Other Resources",
+    "description": "The product constructs the name of a file or ot..."
+  },
+  {
+    "id": "CWE-642",
+    "name": "External Control of Critical State Data",
+    "description": "The product stores security-critical state info..."
+  },
+  {
+    "id": "CWE-643",
+    "name": "Improper Neutralization of Data within XPath Expressions ('XPath Injection')",
+    "description": "The product uses external input to dynamically ..."
+  },
+  {
+    "id": "CWE-644",
+    "name": "Improper Neutralization of HTTP Headers for Scripting Syntax",
+    "description": "The product does not neutralize or incorrectly ..."
+  },
+  {
+    "id": "CWE-645",
+    "name": "Overly Restrictive Account Lockout Mechanism",
+    "description": "The product contains an account lockout protect..."
+  },
+  {
+    "id": "CWE-646",
+    "name": "Reliance on File Name or Extension of Externally-Supplied File",
+    "description": "The product allows a file to be uploaded, but i..."
+  },
+  {
+    "id": "CWE-647",
+    "name": "Use of Non-Canonical URL Paths for Authorization Decisions",
+    "description": "The product defines policy namespaces and makes..."
+  },
+  {
+    "id": "CWE-648",
+    "name": "Incorrect Use of Privileged APIs",
+    "description": "The product does not conform to the API require..."
+  },
+  {
+    "id": "CWE-649",
+    "name": "Reliance on Obfuscation or Encryption of Security-Relevant Inputs without Integrity Checking",
+    "description": "The product uses obfuscation or encryption of i..."
+  },
+  {
+    "id": "CWE-65",
+    "name": "Windows Hard Link",
+    "description": "The product, when opening a file or directory, ..."
+  },
+  {
+    "id": "CWE-650",
+    "name": "Trusting HTTP Permission Methods on the Server Side",
+    "description": "The server contains a protection mechanism that..."
+  },
+  {
+    "id": "CWE-651",
+    "name": "Exposure of WSDL File Containing Sensitive Information",
+    "description": "The Web services architecture may require expos..."
+  },
+  {
+    "id": "CWE-652",
+    "name": "Improper Neutralization of Data within XQuery Expressions ('XQuery Injection')",
+    "description": "The product uses external input to dynamically ..."
+  },
+  {
+    "id": "CWE-653",
+    "name": "Improper Isolation or Compartmentalization",
+    "description": "The product does not properly compartmentalize ..."
+  },
+  {
+    "id": "CWE-654",
+    "name": "Reliance on a Single Factor in a Security Decision",
+    "description": "A protection mechanism relies exclusively, or t..."
+  },
+  {
+    "id": "CWE-655",
+    "name": "Insufficient Psychological Acceptability",
+    "description": "The product has a protection mechanism that is ..."
+  },
+  {
+    "id": "CWE-656",
+    "name": "Reliance on Security Through Obscurity",
+    "description": "The product uses a protection mechanism whose s..."
+  },
+  {
+    "id": "CWE-657",
+    "name": "Violation of Secure Design Principles",
+    "description": "The product violates well-established principle..."
+  },
+  {
+    "id": "CWE-66",
+    "name": "Improper Handling of File Names that Identify Virtual Resources",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-662",
+    "name": "Improper Synchronization",
+    "description": "The product utilizes multiple threads, processe..."
+  },
+  {
+    "id": "CWE-663",
+    "name": "Use of a Non-reentrant Function in a Concurrent Context",
+    "description": "The product calls a non-reentrant function in a..."
+  },
+  {
+    "id": "CWE-664",
+    "name": "Improper Control of a Resource Through its Lifetime",
+    "description": "The product does not maintain or incorrectly ma..."
+  },
+  {
+    "id": "CWE-665",
+    "name": "Improper Initialization",
+    "description": "The product does not initialize or incorrectly ..."
+  },
+  {
+    "id": "CWE-666",
+    "name": "Operation on Resource in Wrong Phase of Lifetime",
+    "description": "The product performs an operation on a resource..."
+  },
+  {
+    "id": "CWE-667",
+    "name": "Improper Locking",
+    "description": "The product does not properly acquire or releas..."
+  },
+  {
+    "id": "CWE-668",
+    "name": "Exposure of Resource to Wrong Sphere",
+    "description": "The product exposes a resource to the wrong con..."
+  },
+  {
+    "id": "CWE-669",
+    "name": "Incorrect Resource Transfer Between Spheres",
+    "description": "The product does not properly transfer a resour..."
+  },
+  {
+    "id": "CWE-67",
+    "name": "Improper Handling of Windows Device Names",
+    "description": "The product constructs pathnames from user inpu..."
+  },
+  {
+    "id": "CWE-670",
+    "name": "Always-Incorrect Control Flow Implementation",
+    "description": "The code contains a control flow path that does..."
+  },
+  {
+    "id": "CWE-671",
+    "name": "Lack of Administrator Control over Security",
+    "description": "The product uses security features in a way tha..."
+  },
+  {
+    "id": "CWE-672",
+    "name": "Operation on a Resource after Expiration or Release",
+    "description": "The product uses, accesses, or otherwise operat..."
+  },
+  {
+    "id": "CWE-673",
+    "name": "External Influence of Sphere Definition",
+    "description": "The product does not prevent the definition of ..."
+  },
+  {
+    "id": "CWE-674",
+    "name": "Uncontrolled Recursion",
+    "description": "The product does not properly control the amoun..."
+  },
+  {
+    "id": "CWE-675",
+    "name": "Multiple Operations on Resource in Single-Operation Context",
+    "description": "The product performs the same operation on a re..."
+  },
+  {
+    "id": "CWE-676",
+    "name": "Use of Potentially Dangerous Function",
+    "description": "The product invokes a potentially dangerous fun..."
+  },
+  {
+    "id": "CWE-680",
+    "name": "Integer Overflow to Buffer Overflow",
+    "description": "The product performs a calculation to determine..."
+  },
+  {
+    "id": "CWE-681",
+    "name": "Incorrect Conversion between Numeric Types",
+    "description": "When converting from one data type to another, ..."
+  },
+  {
+    "id": "CWE-682",
+    "name": "Incorrect Calculation",
+    "description": "The product performs a calculation that generat..."
+  },
+  {
+    "id": "CWE-683",
+    "name": "Function Call With Incorrect Order of Arguments",
+    "description": "The product calls a function, procedure, or rou..."
+  },
+  {
+    "id": "CWE-684",
+    "name": "Incorrect Provision of Specified Functionality",
+    "description": "The code does not function according to its pub..."
+  },
+  {
+    "id": "CWE-685",
+    "name": "Function Call With Incorrect Number of Arguments",
+    "description": "The product calls a function, procedure, or rou..."
+  },
+  {
+    "id": "CWE-686",
+    "name": "Function Call With Incorrect Argument Type",
+    "description": "The product calls a function, procedure, or rou..."
+  },
+  {
+    "id": "CWE-687",
+    "name": "Function Call With Incorrectly Specified Argument Value",
+    "description": "The product calls a function, procedure, or rou..."
+  },
+  {
+    "id": "CWE-688",
+    "name": "Function Call With Incorrect Variable or Reference as Argument",
+    "description": "The product calls a function, procedure, or rou..."
+  },
+  {
+    "id": "CWE-689",
+    "name": "Permission Race Condition During Resource Copy",
+    "description": "The product, while copying or cloning a resourc..."
+  },
+  {
+    "id": "CWE-69",
+    "name": "Improper Handling of Windows ::DATA Alternate Data Stream",
+    "description": "The product does not properly prevent access to..."
+  },
+  {
+    "id": "CWE-690",
+    "name": "Unchecked Return Value to NULL Pointer Dereference",
+    "description": "The product does not check for an error after c..."
+  },
+  {
+    "id": "CWE-691",
+    "name": "Insufficient Control Flow Management",
+    "description": "The code does not sufficiently manage its contr..."
+  },
+  {
+    "id": "CWE-692",
+    "name": "Incomplete Denylist to Cross-Site Scripting",
+    "description": "The product uses a denylist-based protection me..."
+  },
+  {
+    "id": "CWE-693",
+    "name": "Protection Mechanism Failure",
+    "description": "The product does not use or incorrectly uses a ..."
+  },
+  {
+    "id": "CWE-694",
+    "name": "Use of Multiple Resources with Duplicate Identifier",
+    "description": "The product uses multiple resources that can ha..."
+  },
+  {
+    "id": "CWE-695",
+    "name": "Use of Low-Level Functionality",
+    "description": "The product uses low-level functionality that i..."
+  },
+  {
+    "id": "CWE-696",
+    "name": "Incorrect Behavior Order",
+    "description": "The product performs multiple related behaviors..."
+  },
+  {
+    "id": "CWE-697",
+    "name": "Incorrect Comparison",
+    "description": "The product compares two entities in a security..."
+  },
+  {
+    "id": "CWE-698",
+    "name": "Execution After Redirect (EAR)",
+    "description": "The web application sends a redirect to another..."
+  },
+  {
+    "id": "CWE-7",
+    "name": "J2EE Misconfiguration: Missing Custom Error Page",
+    "description": "The default error page of a web application sho..."
+  },
+  {
+    "id": "CWE-703",
+    "name": "Improper Check or Handling of Exceptional Conditions",
+    "description": "The product does not properly anticipate or han..."
+  },
+  {
+    "id": "CWE-704",
+    "name": "Incorrect Type Conversion or Cast",
+    "description": "The product does not correctly convert an objec..."
+  },
+  {
+    "id": "CWE-705",
+    "name": "Incorrect Control Flow Scoping",
+    "description": "The product does not properly return control fl..."
+  },
+  {
+    "id": "CWE-706",
+    "name": "Use of Incorrectly-Resolved Name or Reference",
+    "description": "The product uses a name or reference to access ..."
+  },
+  {
+    "id": "CWE-707",
+    "name": "Improper Neutralization",
+    "description": "The product does not ensure or incorrectly ensu..."
+  },
+  {
+    "id": "CWE-708",
+    "name": "Incorrect Ownership Assignment",
+    "description": "The product assigns an owner to a resource, but..."
+  },
+  {
+    "id": "CWE-710",
+    "name": "Improper Adherence to Coding Standards",
+    "description": "The product does not follow certain coding rule..."
+  },
+  {
+    "id": "CWE-72",
+    "name": "Improper Handling of Apple HFS+ Alternate Data Stream Path",
+    "description": "The product does not properly handle special pa..."
+  },
+  {
+    "id": "CWE-73",
+    "name": "External Control of File Name or Path",
+    "description": "The product allows user input to control or inf..."
+  },
+  {
+    "id": "CWE-732",
+    "name": "Incorrect Permission Assignment for Critical Resource",
+    "description": "The product specifies permissions for a securit..."
+  },
+  {
+    "id": "CWE-733",
+    "name": "Compiler Optimization Removal or Modification of Security-critical Code",
+    "description": "The developer builds a security-critical protec..."
+  },
+  {
+    "id": "CWE-74",
+    "name": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')",
+    "description": "The product constructs all or part of a command..."
+  },
+  {
+    "id": "CWE-749",
+    "name": "Exposed Dangerous Method or Function",
+    "description": "The product provides an Applications Programmin..."
+  },
+  {
+    "id": "CWE-75",
+    "name": "Failure to Sanitize Special Elements into a Different Plane (Special Element Injection)",
+    "description": "The product does not adequately filter user-con..."
+  },
+  {
+    "id": "CWE-754",
+    "name": "Improper Check for Unusual or Exceptional Conditions",
+    "description": "The product does not check or incorrectly check..."
+  },
+  {
+    "id": "CWE-755",
+    "name": "Improper Handling of Exceptional Conditions",
+    "description": "The product does not handle or incorrectly hand..."
+  },
+  {
+    "id": "CWE-756",
+    "name": "Missing Custom Error Page",
+    "description": "The product does not return custom error pages ..."
+  },
+  {
+    "id": "CWE-757",
+    "name": "Selection of Less-Secure Algorithm During Negotiation ('Algorithm Downgrade')",
+    "description": "A protocol or its implementation supports inter..."
+  },
+  {
+    "id": "CWE-758",
+    "name": "Reliance on Undefined, Unspecified, or Implementation-Defined Behavior",
+    "description": "The product uses an API function, data structur..."
+  },
+  {
+    "id": "CWE-759",
+    "name": "Use of a One-Way Hash without a Salt",
+    "description": "The product uses a one-way cryptographic hash a..."
+  },
+  {
+    "id": "CWE-76",
+    "name": "Improper Neutralization of Equivalent Special Elements",
+    "description": "The product correctly neutralizes certain speci..."
+  },
+  {
+    "id": "CWE-760",
+    "name": "Use of a One-Way Hash with a Predictable Salt",
+    "description": "The product uses a one-way cryptographic hash a..."
+  },
+  {
+    "id": "CWE-761",
+    "name": "Free of Pointer not at Start of Buffer",
+    "description": "The product calls free() on a pointer to a memo..."
+  },
+  {
+    "id": "CWE-762",
+    "name": "Mismatched Memory Management Routines",
+    "description": "The product attempts to return a memory resourc..."
+  },
+  {
+    "id": "CWE-763",
+    "name": "Release of Invalid Pointer or Reference",
+    "description": "The product attempts to return a memory resourc..."
+  },
+  {
+    "id": "CWE-764",
+    "name": "Multiple Locks of a Critical Resource",
+    "description": "The product locks a critical resource more time..."
+  },
+  {
+    "id": "CWE-765",
+    "name": "Multiple Unlocks of a Critical Resource",
+    "description": "The product unlocks a critical resource more ti..."
+  },
+  {
+    "id": "CWE-766",
+    "name": "Critical Data Element Declared Public",
+    "description": "The product declares a critical variable, field..."
+  },
+  {
+    "id": "CWE-767",
+    "name": "Access to Critical Private Variable via Public Method",
+    "description": "The product defines a public method that reads ..."
+  },
+  {
+    "id": "CWE-768",
+    "name": "Incorrect Short Circuit Evaluation",
+    "description": "The product contains a conditional statement wi..."
+  },
+  {
+    "id": "CWE-77",
+    "name": "Improper Neutralization of Special Elements used in a Command ('Command Injection')",
+    "description": "The product constructs all or part of a command..."
+  },
+  {
+    "id": "CWE-770",
+    "name": "Allocation of Resources Without Limits or Throttling",
+    "description": "The product allocates a reusable resource or gr..."
+  },
+  {
+    "id": "CWE-771",
+    "name": "Missing Reference to Active Allocated Resource",
+    "description": "The product does not properly maintain a refere..."
+  },
+  {
+    "id": "CWE-772",
+    "name": "Missing Release of Resource after Effective Lifetime",
+    "description": "The product does not release a resource after i..."
+  },
+  {
+    "id": "CWE-773",
+    "name": "Missing Reference to Active File Descriptor or Handle",
+    "description": "The product does not properly maintain referenc..."
+  },
+  {
+    "id": "CWE-774",
+    "name": "Allocation of File Descriptors or Handles Without Limits or Throttling",
+    "description": "The product allocates file descriptors or handl..."
+  },
+  {
+    "id": "CWE-775",
+    "name": "Missing Release of File Descriptor or Handle after Effective Lifetime",
+    "description": "The product does not release a file descriptor ..."
+  },
+  {
+    "id": "CWE-776",
+    "name": "Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')",
+    "description": "The product uses XML documents and allows their..."
+  },
+  {
+    "id": "CWE-777",
+    "name": "Regular Expression without Anchors",
+    "description": "The product uses a regular expression to perfor..."
+  },
+  {
+    "id": "CWE-778",
+    "name": "Insufficient Logging",
+    "description": "When a security-critical event occurs, the prod..."
+  },
+  {
+    "id": "CWE-779",
+    "name": "Logging of Excessive Data",
+    "description": "The product logs too much information, making l..."
+  },
+  {
+    "id": "CWE-78",
+    "name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+    "description": "The product constructs all or part of an OS com..."
+  },
+  {
+    "id": "CWE-780",
+    "name": "Use of RSA Algorithm without OAEP",
+    "description": "The product uses the RSA algorithm but does not..."
+  },
+  {
+    "id": "CWE-781",
+    "name": "Improper Address Validation in IOCTL with METHOD_NEITHER I/O Control Code",
+    "description": "The product defines an IOCTL that uses METHOD_N..."
+  },
+  {
+    "id": "CWE-782",
+    "name": "Exposed IOCTL with Insufficient Access Control",
+    "description": "The product implements an IOCTL with functional..."
+  },
+  {
+    "id": "CWE-783",
+    "name": "Operator Precedence Logic Error",
+    "description": "The product uses an expression in which operato..."
+  },
+  {
+    "id": "CWE-784",
+    "name": "Reliance on Cookies without Validation and Integrity Checking in a Security Decision",
+    "description": "The product uses a protection mechanism that re..."
+  },
+  {
+    "id": "CWE-785",
+    "name": "Use of Path Manipulation Function without Maximum-sized Buffer",
+    "description": "The product invokes a function for normalizing ..."
+  },
+  {
+    "id": "CWE-786",
+    "name": "Access of Memory Location Before Start of Buffer",
+    "description": "The product reads or writes to a buffer using a..."
+  },
+  {
+    "id": "CWE-787",
+    "name": "Out-of-bounds Write",
+    "description": "The product writes data past the end, or before..."
+  },
+  {
+    "id": "CWE-788",
+    "name": "Access of Memory Location After End of Buffer",
+    "description": "The product reads or writes to a buffer using a..."
+  },
+  {
+    "id": "CWE-789",
+    "name": "Memory Allocation with Excessive Size Value",
+    "description": "The product allocates memory based on an untrus..."
+  },
+  {
+    "id": "CWE-79",
+    "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+    "description": "The product does not neutralize or incorrectly ..."
+  },
+  {
+    "id": "CWE-790",
+    "name": "Improper Filtering of Special Elements",
+    "description": "The product receives data from an upstream comp..."
+  },
+  {
+    "id": "CWE-791",
+    "name": "Incomplete Filtering of Special Elements",
+    "description": "The product receives data from an upstream comp..."
+  },
+  {
+    "id": "CWE-792",
+    "name": "Incomplete Filtering of One or More Instances of Special Elements",
+    "description": "The product receives data from an upstream comp..."
+  },
+  {
+    "id": "CWE-793",
+    "name": "Only Filtering One Instance of a Special Element",
+    "description": "The product receives data from an upstream comp..."
+  },
+  {
+    "id": "CWE-794",
+    "name": "Incomplete Filtering of Multiple Instances of Special Elements",
+    "description": "The product receives data from an upstream comp..."
+  },
+  {
+    "id": "CWE-795",
+    "name": "Only Filtering Special Elements at a Specified Location",
+    "description": "The product receives data from an upstream comp..."
+  },
+  {
+    "id": "CWE-796",
+    "name": "Only Filtering Special Elements Relative to a Marker",
+    "description": "The product receives data from an upstream comp..."
+  },
+  {
+    "id": "CWE-797",
+    "name": "Only Filtering Special Elements at an Absolute Position",
+    "description": "The product receives data from an upstream comp..."
+  },
+  {
+    "id": "CWE-798",
+    "name": "Use of Hard-coded Credentials",
+    "description": "The product contains hard-coded credentials, su..."
+  },
+  {
+    "id": "CWE-799",
+    "name": "Improper Control of Interaction Frequency",
+    "description": "The product does not properly limit the number ..."
+  },
+  {
+    "id": "CWE-8",
+    "name": "J2EE Misconfiguration: Entity Bean Declared Remote",
+    "description": "When an application exposes a remote interface ..."
+  },
+  {
+    "id": "CWE-80",
+    "name": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-804",
+    "name": "Guessable CAPTCHA",
+    "description": "The product uses a CAPTCHA challenge, but the c..."
+  },
+  {
+    "id": "CWE-805",
+    "name": "Buffer Access with Incorrect Length Value",
+    "description": "The product uses a sequential operation to read..."
+  },
+  {
+    "id": "CWE-806",
+    "name": "Buffer Access Using Size of Source Buffer",
+    "description": "The product uses the size of a source buffer wh..."
+  },
+  {
+    "id": "CWE-807",
+    "name": "Reliance on Untrusted Inputs in a Security Decision",
+    "description": "The product uses a protection mechanism that re..."
+  },
+  {
+    "id": "CWE-81",
+    "name": "Improper Neutralization of Script in an Error Message Web Page",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-82",
+    "name": "Improper Neutralization of Script in Attributes of IMG Tags in a Web Page",
+    "description": "The web application does not neutralize or inco..."
+  },
+  {
+    "id": "CWE-820",
+    "name": "Missing Synchronization",
+    "description": "The product utilizes a shared resource in a con..."
+  },
+  {
+    "id": "CWE-821",
+    "name": "Incorrect Synchronization",
+    "description": "The product utilizes a shared resource in a con..."
+  },
+  {
+    "id": "CWE-822",
+    "name": "Untrusted Pointer Dereference",
+    "description": "The product obtains a value from an untrusted s..."
+  },
+  {
+    "id": "CWE-823",
+    "name": "Use of Out-of-range Pointer Offset",
+    "description": "The product performs pointer arithmetic on a va..."
+  },
+  {
+    "id": "CWE-824",
+    "name": "Access of Uninitialized Pointer",
+    "description": "The product accesses or uses a pointer that has..."
+  },
+  {
+    "id": "CWE-825",
+    "name": "Expired Pointer Dereference",
+    "description": "The product dereferences a pointer that contain..."
+  },
+  {
+    "id": "CWE-826",
+    "name": "Premature Release of Resource During Expected Lifetime",
+    "description": "The product releases a resource that is still i..."
+  },
+  {
+    "id": "CWE-827",
+    "name": "Improper Control of Document Type Definition",
+    "description": "The product does not restrict a reference to a ..."
+  },
+  {
+    "id": "CWE-828",
+    "name": "Signal Handler with Functionality that is not Asynchronous-Safe",
+    "description": "The product defines a signal handler that conta..."
+  },
+  {
+    "id": "CWE-829",
+    "name": "Inclusion of Functionality from Untrusted Control Sphere",
+    "description": "The product imports, requires, or includes exec..."
+  },
+  {
+    "id": "CWE-83",
+    "name": "Improper Neutralization of Script in Attributes in a Web Page",
+    "description": "The product does not neutralize or incorrectly ..."
+  },
+  {
+    "id": "CWE-830",
+    "name": "Inclusion of Web Functionality from an Untrusted Source",
+    "description": "The product includes web functionality (such as..."
+  },
+  {
+    "id": "CWE-831",
+    "name": "Signal Handler Function Associated with Multiple Signals",
+    "description": "The product defines a function that is used as ..."
+  },
+  {
+    "id": "CWE-832",
+    "name": "Unlock of a Resource that is not Locked",
+    "description": "The product attempts to unlock a resource that ..."
+  },
+  {
+    "id": "CWE-833",
+    "name": "Deadlock",
+    "description": "The product contains multiple threads or execut..."
+  },
+  {
+    "id": "CWE-834",
+    "name": "Excessive Iteration",
+    "description": "The product performs an iteration or loop witho..."
+  },
+  {
+    "id": "CWE-835",
+    "name": "Loop with Unreachable Exit Condition ('Infinite Loop')",
+    "description": "The product contains an iteration or loop with ..."
+  },
+  {
+    "id": "CWE-836",
+    "name": "Use of Password Hash Instead of Password for Authentication",
+    "description": "The product records password hashes in a data s..."
+  },
+  {
+    "id": "CWE-837",
+    "name": "Improper Enforcement of a Single, Unique Action",
+    "description": "The product requires that an actor should only ..."
+  },
+  {
+    "id": "CWE-838",
+    "name": "Inappropriate Encoding for Output Context",
+    "description": "The product uses or specifies an encoding when ..."
+  },
+  {
+    "id": "CWE-839",
+    "name": "Numeric Range Comparison Without Minimum Check",
+    "description": "The product checks a value to ensure that it is..."
+  },
+  {
+    "id": "CWE-84",
+    "name": "Improper Neutralization of Encoded URI Schemes in a Web Page",
+    "description": "The web application improperly neutralizes user..."
+  },
+  {
+    "id": "CWE-841",
+    "name": "Improper Enforcement of Behavioral Workflow",
+    "description": "The product supports a session in which more th..."
+  },
+  {
+    "id": "CWE-842",
+    "name": "Placement of User into Incorrect Group",
+    "description": "The product or the administrator places a user ..."
+  },
+  {
+    "id": "CWE-843",
+    "name": "Access of Resource Using Incompatible Type ('Type Confusion')",
+    "description": "The product allocates or initializes a resource..."
+  },
+  {
+    "id": "CWE-85",
+    "name": "Doubled Character XSS Manipulations",
+    "description": "The web application does not filter user-contro..."
+  },
+  {
+    "id": "CWE-86",
+    "name": "Improper Neutralization of Invalid Characters in Identifiers in Web Pages",
+    "description": "The product does not neutralize or incorrectly ..."
+  },
+  {
+    "id": "CWE-862",
+    "name": "Missing Authorization",
+    "description": "The product does not perform an authorization c..."
+  },
+  {
+    "id": "CWE-863",
+    "name": "Incorrect Authorization",
+    "description": "The product performs an authorization check whe..."
+  },
+  {
+    "id": "CWE-87",
+    "name": "Improper Neutralization of Alternate XSS Syntax",
+    "description": "The product does not neutralize or incorrectly ..."
+  },
+  {
+    "id": "CWE-88",
+    "name": "Improper Neutralization of Argument Delimiters in a Command ('Argument Injection')",
+    "description": "The product constructs a string for a command t..."
+  },
+  {
+    "id": "CWE-89",
+    "name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+    "description": "The product constructs all or part of an SQL co..."
+  },
+  {
+    "id": "CWE-9",
+    "name": "J2EE Misconfiguration: Weak Access Permissions for EJB Methods",
+    "description": "If elevated access rights are assigned to EJB m..."
+  },
+  {
+    "id": "CWE-90",
+    "name": "Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection')",
+    "description": "The product constructs all or part of an LDAP q..."
+  },
+  {
+    "id": "CWE-908",
+    "name": "Use of Uninitialized Resource",
+    "description": "The product uses or accesses a resource that ha..."
+  },
+  {
+    "id": "CWE-909",
+    "name": "Missing Initialization of Resource",
+    "description": "The product does not initialize a critical reso..."
+  },
+  {
+    "id": "CWE-91",
+    "name": "XML Injection (aka Blind XPath Injection)",
+    "description": "The product does not properly neutralize specia..."
+  },
+  {
+    "id": "CWE-910",
+    "name": "Use of Expired File Descriptor",
+    "description": "The product uses or accesses a file descriptor ..."
+  },
+  {
+    "id": "CWE-911",
+    "name": "Improper Update of Reference Count",
+    "description": "The product uses a reference count to manage a ..."
+  },
+  {
+    "id": "CWE-912",
+    "name": "Hidden Functionality",
+    "description": "The product contains functionality that is not ..."
+  },
+  {
+    "id": "CWE-913",
+    "name": "Improper Control of Dynamically-Managed Code Resources",
+    "description": "The product does not properly restrict reading ..."
+  },
+  {
+    "id": "CWE-914",
+    "name": "Improper Control of Dynamically-Identified Variables",
+    "description": "The product does not properly restrict reading ..."
+  },
+  {
+    "id": "CWE-915",
+    "name": "Improperly Controlled Modification of Dynamically-Determined Object Attributes",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-916",
+    "name": "Use of Password Hash With Insufficient Computational Effort",
+    "description": "The product generates a hash for a password, bu..."
+  },
+  {
+    "id": "CWE-917",
+    "name": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection')",
+    "description": "The product constructs all or part of an expres..."
+  },
+  {
+    "id": "CWE-918",
+    "name": "Server-Side Request Forgery (SSRF)",
+    "description": "The web server receives a URL or similar reques..."
+  },
+  {
+    "id": "CWE-920",
+    "name": "Improper Restriction of Power Consumption",
+    "description": "The product operates in an environment in which..."
+  },
+  {
+    "id": "CWE-921",
+    "name": "Storage of Sensitive Data in a Mechanism without Access Control",
+    "description": "The product stores sensitive information in a f..."
+  },
+  {
+    "id": "CWE-922",
+    "name": "Insecure Storage of Sensitive Information",
+    "description": "The product stores sensitive information withou..."
+  },
+  {
+    "id": "CWE-923",
+    "name": "Improper Restriction of Communication Channel to Intended Endpoints",
+    "description": "The product establishes a communication channel..."
+  },
+  {
+    "id": "CWE-924",
+    "name": "Improper Enforcement of Message Integrity During Transmission in a Communication Channel",
+    "description": "The product establishes a communication channel..."
+  },
+  {
+    "id": "CWE-925",
+    "name": "Improper Verification of Intent by Broadcast Receiver",
+    "description": "The Android application uses a Broadcast Receiv..."
+  },
+  {
+    "id": "CWE-926",
+    "name": "Improper Export of Android Application Components",
+    "description": "The Android application exports a component for..."
+  },
+  {
+    "id": "CWE-927",
+    "name": "Use of Implicit Intent for Sensitive Communication",
+    "description": "The Android application uses an implicit intent..."
+  },
+  {
+    "id": "CWE-93",
+    "name": "Improper Neutralization of CRLF Sequences ('CRLF Injection')",
+    "description": "The product uses CRLF (carriage return line fee..."
+  },
+  {
+    "id": "CWE-939",
+    "name": "Improper Authorization in Handler for Custom URL Scheme",
+    "description": "The product uses a handler for a custom URL sch..."
+  },
+  {
+    "id": "CWE-94",
+    "name": "Improper Control of Generation of Code ('Code Injection')",
+    "description": "The product constructs all or part of a code se..."
+  },
+  {
+    "id": "CWE-940",
+    "name": "Improper Verification of Source of a Communication Channel",
+    "description": "The product establishes a communication channel..."
+  },
+  {
+    "id": "CWE-941",
+    "name": "Incorrectly Specified Destination in a Communication Channel",
+    "description": "The product creates a communication channel to ..."
+  },
+  {
+    "id": "CWE-942",
+    "name": "Permissive Cross-domain Security Policy with Untrusted Domains",
+    "description": "The product uses a web-client protection mechan..."
+  },
+  {
+    "id": "CWE-943",
+    "name": "Improper Neutralization of Special Elements in Data Query Logic",
+    "description": "The product generates a query intended to acces..."
+  },
+  {
+    "id": "CWE-95",
+    "name": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-96",
+    "name": "Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')",
+    "description": "The product receives input from an upstream com..."
+  },
+  {
+    "id": "CWE-97",
+    "name": "Improper Neutralization of Server-Side Includes (SSI) Within a Web Page",
+    "description": "The product generates a web page, but does not ..."
+  },
+  {
+    "id": "CWE-98",
+    "name": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion')",
+    "description": "The PHP application receives input from an upst..."
+  },
+  {
+    "id": "CWE-99",
+    "name": "Improper Control of Resource Identifiers ('Resource Injection')",
+    "description": "The product receives input from an upstream com..."
+  }
+]

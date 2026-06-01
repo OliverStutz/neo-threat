@@ -1,0 +1,13 @@
+.artifacts/
+__pycache__/
+*.py[cod]
+*.pyo
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.env
+.venv
+*.log
+.envrc

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "TA0001",
+    "name": "Initial Access",
+    "shortname": "initial-access"
+  },
+  {
+    "id": "TA0002",
+    "name": "Execution",
+    "shortname": "execution"
+  },
+  {
+    "id": "TA0003",
+    "name": "Persistence",
+    "shortname": "persistence"
+  },
+  {
+    "id": "TA0004",
+    "name": "Privilege Escalation",
+    "shortname": "privilege-escalation"
+  },
+  {
+    "id": "TA0005",
+    "name": "Stealth",
+    "shortname": "stealth"
+  },
+  {
+    "id": "TA0006",
+    "name": "Credential Access",
+    "shortname": "credential-access"
+  },
+  {
+    "id": "TA0007",
+    "name": "Discovery",
+    "shortname": "discovery"
+  },
+  {
+    "id": "TA0008",
+    "name": "Lateral Movement",
+    "shortname": "lateral-movement"
+  },
+  {
+    "id": "TA0009",
+    "name": "Collection",
+    "shortname": "collection"
+  },
+  {
+    "id": "TA0010",
+    "name": "Exfiltration",
+    "shortname": "exfiltration"
+  },
+  {
+    "id": "TA0011",
+    "name": "Command and Control",
+    "shortname": "command-and-control"
+  },
+  {
+    "id": "TA0040",
+    "name": "Impact",
+    "shortname": "impact"
+  },
+  {
+    "id": "TA0042",
+    "name": "Resource Development",
+    "shortname": "resource-development"
+  },
+  {
+    "id": "TA0043",
+    "name": "Reconnaissance",
+    "shortname": "reconnaissance"
+  },
+  {
+    "id": "TA0112",
+    "name": "Defense Impairment",
+    "shortname": "defense-impairment"
+  }
+]

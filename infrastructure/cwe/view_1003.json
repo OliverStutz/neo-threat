@@ -1,0 +1,746 @@
+[
+  {
+    "id": "CWE-22",
+    "name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+    "abstraction": "Base",
+    "status": "Stable",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the product does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory."
+  },
+  {
+    "id": "CWE-59",
+    "name": "Improper Link Resolution Before File Access ('Link Following')",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product attempts to access a file based on the filename, but it does not properly prevent that filename from identifying a link or shortcut that resolves to an unintended resource."
+  },
+  {
+    "id": "CWE-77",
+    "name": "Improper Neutralization of Special Elements used in a Command ('Command Injection')",
+    "abstraction": "Class",
+    "status": "Draft",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product constructs all or part of a command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended command when it is sent to a downstream component."
+  },
+  {
+    "id": "CWE-78",
+    "name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+    "abstraction": "Base",
+    "status": "Stable",
+    "mapping_usage": "Allowed",
+    "description": "The product constructs all or part of an OS command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended OS command when it is sent to a downstream component."
+  },
+  {
+    "id": "CWE-79",
+    "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+    "abstraction": "Base",
+    "status": "Stable",
+    "mapping_usage": "Allowed",
+    "description": "The product does not neutralize or incorrectly neutralizes user-controllable input before it is placed in output that is used as a web page that is served to other users."
+  },
+  {
+    "id": "CWE-88",
+    "name": "Improper Neutralization of Argument Delimiters in a Command ('Argument Injection')",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product constructs a string for a command to be executed by a separate component in another control sphere, but it does not properly delimit the intended arguments, options, or switches within that command string."
+  },
+  {
+    "id": "CWE-89",
+    "name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+    "abstraction": "Base",
+    "status": "Stable",
+    "mapping_usage": "Allowed",
+    "description": "The product constructs all or part of an SQL command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended SQL command when it is sent to a downstream component. Without sufficient removal or quoting of SQL syntax in user-controllable inputs, the generated SQL query can cause those inputs to be interpreted as SQL instead of ordinary user data."
+  },
+  {
+    "id": "CWE-91",
+    "name": "XML Injection (aka Blind XPath Injection)",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product does not properly neutralize special elements that are used in XML, allowing attackers to modify the syntax, content, or commands of the XML before it is processed by an end system."
+  },
+  {
+    "id": "CWE-94",
+    "name": "Improper Control of Generation of Code ('Code Injection')",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product constructs all or part of a code segment using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the syntax or behavior of the intended code segment."
+  },
+  {
+    "id": "CWE-120",
+    "name": "Buffer Copy without Checking Size of Input ('Classic Buffer Overflow')",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product copies an input buffer to an output buffer without verifying that the size of the input buffer is less than the size of the output buffer."
+  },
+  {
+    "id": "CWE-125",
+    "name": "Out-of-bounds Read",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product reads data past the end, or before the beginning, of the intended buffer."
+  },
+  {
+    "id": "CWE-129",
+    "name": "Improper Validation of Array Index",
+    "abstraction": "Variant",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product uses untrusted input when calculating or using an array index, but the product does not validate or incorrectly validates the index to ensure the index references a valid position within the array."
+  },
+  {
+    "id": "CWE-131",
+    "name": "Incorrect Calculation of Buffer Size",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not correctly calculate the size to be used when allocating a buffer, which could lead to a buffer overflow."
+  },
+  {
+    "id": "CWE-134",
+    "name": "Use of Externally-Controlled Format String",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product uses a function that accepts a format string as an argument, but the format string originates from an external source."
+  },
+  {
+    "id": "CWE-178",
+    "name": "Improper Handling of Case Sensitivity",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product does not properly account for differences in case sensitivity when accessing or determining the properties of a resource, leading to inconsistent results."
+  },
+  {
+    "id": "CWE-190",
+    "name": "Integer Overflow or Wraparound",
+    "abstraction": "Base",
+    "status": "Stable",
+    "mapping_usage": "Allowed",
+    "description": "The product performs a calculation that can produce an integer overflow or wraparound when the logic assumes that the resulting value will always be larger than the original value. This occurs when an integer value is incremented to a value that is too large to store in the associated representation. When this occurs, the value may become a very small or negative number."
+  },
+  {
+    "id": "CWE-191",
+    "name": "Integer Underflow (Wrap or Wraparound)",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product subtracts one value from another, such that the result is less than the minimum allowable integer value, which produces a value that is not equal to the correct result."
+  },
+  {
+    "id": "CWE-193",
+    "name": "Off-by-one Error",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "A product calculates or uses an incorrect maximum or minimum value that is 1 more, or 1 less, than the correct value."
+  },
+  {
+    "id": "CWE-203",
+    "name": "Observable Discrepancy",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product behaves differently or sends different responses under different circumstances in a way that is observable to an unauthorized actor."
+  },
+  {
+    "id": "CWE-209",
+    "name": "Generation of Error Message Containing Sensitive Information",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product generates an error message that includes sensitive information about its environment, users, or associated data."
+  },
+  {
+    "id": "CWE-212",
+    "name": "Improper Removal of Sensitive Information Before Storage or Transfer",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product stores, transfers, or shares a resource that contains sensitive information, but it does not properly remove that information before the product makes the resource available to unauthorized actors."
+  },
+  {
+    "id": "CWE-252",
+    "name": "Unchecked Return Value",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not check the return value from a method or function, which can prevent it from detecting unexpected states and conditions."
+  },
+  {
+    "id": "CWE-273",
+    "name": "Improper Check for Dropped Privileges",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product attempts to drop privileges but does not check or incorrectly checks to see if the drop succeeded."
+  },
+  {
+    "id": "CWE-276",
+    "name": "Incorrect Default Permissions",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "During installation, installed file permissions are set to allow anyone to modify those files."
+  },
+  {
+    "id": "CWE-281",
+    "name": "Improper Preservation of Permissions",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not preserve permissions or incorrectly preserves permissions when copying, restoring, or sharing objects, which can cause them to have less restrictive permissions than intended."
+  },
+  {
+    "id": "CWE-290",
+    "name": "Authentication Bypass by Spoofing",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "This attack-focused weakness is caused by incorrectly implemented authentication schemes that are subject to spoofing attacks."
+  },
+  {
+    "id": "CWE-294",
+    "name": "Authentication Bypass by Capture-replay",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "A capture-replay flaw exists when the design of the product makes it possible for a malicious user to sniff network traffic and bypass authentication by replaying it to the server in question to the same effect as the original message (or with minor changes)."
+  },
+  {
+    "id": "CWE-295",
+    "name": "Improper Certificate Validation",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not validate, or incorrectly validates, a certificate."
+  },
+  {
+    "id": "CWE-306",
+    "name": "Missing Authentication for Critical Function",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not perform any authentication for functionality that requires a provable user identity or consumes a significant amount of resources."
+  },
+  {
+    "id": "CWE-307",
+    "name": "Improper Restriction of Excessive Authentication Attempts",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not implement sufficient measures to prevent multiple failed authentication attempts within a short time frame."
+  },
+  {
+    "id": "CWE-312",
+    "name": "Cleartext Storage of Sensitive Information",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product stores sensitive information in cleartext within a resource that might be accessible to another control sphere."
+  },
+  {
+    "id": "CWE-319",
+    "name": "Cleartext Transmission of Sensitive Information",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product transmits sensitive or security-critical data in cleartext in a communication channel that can be sniffed by unauthorized actors."
+  },
+  {
+    "id": "CWE-331",
+    "name": "Insufficient Entropy",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product uses an algorithm or scheme that produces insufficient entropy, leaving patterns or clusters of values that are more likely to occur than others."
+  },
+  {
+    "id": "CWE-335",
+    "name": "Incorrect Usage of Seeds in Pseudo-Random Number Generator (PRNG)",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product uses a Pseudo-Random Number Generator (PRNG) but does not correctly manage seeds."
+  },
+  {
+    "id": "CWE-338",
+    "name": "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product uses a Pseudo-Random Number Generator (PRNG) in a security context, but the PRNG's algorithm is not cryptographically strong."
+  },
+  {
+    "id": "CWE-346",
+    "name": "Origin Validation Error",
+    "abstraction": "Class",
+    "status": "Draft",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product does not properly verify that the source of data or communication is valid."
+  },
+  {
+    "id": "CWE-347",
+    "name": "Improper Verification of Cryptographic Signature",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not verify, or incorrectly verifies, the cryptographic signature for data."
+  },
+  {
+    "id": "CWE-352",
+    "name": "Cross-Site Request Forgery (CSRF)",
+    "abstraction": "Compound",
+    "status": "Stable",
+    "mapping_usage": "Allowed",
+    "description": "The web application does not, or cannot, sufficiently verify whether a request was intentionally provided by the user who sent the request, which could have originated from an unauthorized actor."
+  },
+  {
+    "id": "CWE-354",
+    "name": "Improper Validation of Integrity Check Value",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not validate or incorrectly validates the integrity check values or \"checksums\" of a message. This may prevent it from detecting if the data has been modified or corrupted in transmission."
+  },
+  {
+    "id": "CWE-367",
+    "name": "Time-of-check Time-of-use (TOCTOU) Race Condition",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product checks the state of a resource before using that resource, but the resource's state can change between the check and the use in a way that invalidates the results of the check."
+  },
+  {
+    "id": "CWE-369",
+    "name": "Divide By Zero",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product divides a value by zero."
+  },
+  {
+    "id": "CWE-384",
+    "name": "Session Fixation",
+    "abstraction": "Compound",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "Authenticating a user, or otherwise establishing a new user session, without invalidating any existing session identifier gives an attacker the opportunity to steal authenticated sessions."
+  },
+  {
+    "id": "CWE-401",
+    "name": "Missing Release of Memory after Effective Lifetime",
+    "abstraction": "Variant",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not sufficiently track and release allocated memory after it has been used, making the memory unavailable for reallocation and reuse."
+  },
+  {
+    "id": "CWE-415",
+    "name": "Double Free",
+    "abstraction": "Variant",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product calls free() twice on the same memory address."
+  },
+  {
+    "id": "CWE-416",
+    "name": "Use After Free",
+    "abstraction": "Variant",
+    "status": "Stable",
+    "mapping_usage": "Allowed",
+    "description": "The product reuses or references memory after it has been freed. At some point afterward, the memory may be allocated again and saved in another pointer, while the original pointer references a location somewhere within the new allocation. Any operations using the original pointer are no longer valid because the memory \"belongs\" to the code that operates on the new pointer."
+  },
+  {
+    "id": "CWE-425",
+    "name": "Direct Request ('Forced Browsing')",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The web application does not adequately enforce appropriate authorization on all restricted URLs, scripts, or files."
+  },
+  {
+    "id": "CWE-426",
+    "name": "Untrusted Search Path",
+    "abstraction": "Base",
+    "status": "Stable",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product searches for critical resources using an externally-supplied search path that can point to resources that are not under the product's direct control."
+  },
+  {
+    "id": "CWE-427",
+    "name": "Uncontrolled Search Path Element",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product uses a fixed or controlled search path to find resources, but one or more locations in that path can be under the control of unintended actors."
+  },
+  {
+    "id": "CWE-428",
+    "name": "Unquoted Search Path or Element",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product uses a search path that contains an unquoted element, in which the element contains whitespace or other separators. This can cause the product to access resources in a parent path."
+  },
+  {
+    "id": "CWE-434",
+    "name": "Unrestricted Upload of File with Dangerous Type",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product allows the upload or transfer of dangerous file types that are automatically processed within its environment."
+  },
+  {
+    "id": "CWE-444",
+    "name": "Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling')",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product acts as an intermediary HTTP agent (such as a proxy or firewall) in the data flow between two entities such as a client and server, but it does not interpret malformed HTTP requests or responses in ways that are consistent with how the messages will be processed by those entities that are at the ultimate destination."
+  },
+  {
+    "id": "CWE-459",
+    "name": "Incomplete Cleanup",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not properly \"clean up\" and remove temporary or supporting resources after they have been used."
+  },
+  {
+    "id": "CWE-470",
+    "name": "Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product uses external input with reflection to select which classes or code to use, but it does not sufficiently prevent the input from selecting improper classes or code."
+  },
+  {
+    "id": "CWE-476",
+    "name": "NULL Pointer Dereference",
+    "abstraction": "Base",
+    "status": "Stable",
+    "mapping_usage": "Allowed",
+    "description": "The product dereferences a pointer that it expects to be valid but is NULL."
+  },
+  {
+    "id": "CWE-494",
+    "name": "Download of Code Without Integrity Check",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product downloads source code or an executable from a remote location and executes the code without sufficiently verifying the origin and integrity of the code."
+  },
+  {
+    "id": "CWE-502",
+    "name": "Deserialization of Untrusted Data",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product deserializes untrusted data without sufficiently ensuring that the resulting data will be valid."
+  },
+  {
+    "id": "CWE-521",
+    "name": "Weak Password Requirements",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not require that users should have strong passwords."
+  },
+  {
+    "id": "CWE-522",
+    "name": "Insufficiently Protected Credentials",
+    "abstraction": "Class",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product transmits or stores authentication credentials, but it uses an insecure method that is susceptible to unauthorized interception and/or retrieval."
+  },
+  {
+    "id": "CWE-532",
+    "name": "Insertion of Sensitive Information into Log File",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product writes sensitive information to a log file."
+  },
+  {
+    "id": "CWE-552",
+    "name": "Files or Directories Accessible to External Parties",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product makes files or directories accessible to unauthorized actors, even though they should not be."
+  },
+  {
+    "id": "CWE-565",
+    "name": "Reliance on Cookies without Validation and Integrity Checking",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product relies on the existence or values of cookies when performing security-critical operations, but it does not properly ensure that the setting is valid for the associated user."
+  },
+  {
+    "id": "CWE-601",
+    "name": "URL Redirection to Untrusted Site ('Open Redirect')",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The web application accepts a user-controlled input that specifies a link to an external site, and uses that link in a redirect."
+  },
+  {
+    "id": "CWE-611",
+    "name": "Improper Restriction of XML External Entity Reference",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product processes an XML document that can contain XML entities with URIs that resolve to documents outside of the intended sphere of control, causing the product to embed incorrect documents into its output."
+  },
+  {
+    "id": "CWE-613",
+    "name": "Insufficient Session Expiration",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "According to WASC, \"Insufficient Session Expiration is when a web site permits an attacker to reuse old session credentials or session IDs for authorization.\""
+  },
+  {
+    "id": "CWE-617",
+    "name": "Reachable Assertion",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product contains an assert() or similar statement that can be triggered by an attacker, which leads to an application exit or other behavior that is more severe than necessary."
+  },
+  {
+    "id": "CWE-639",
+    "name": "Authorization Bypass Through User-Controlled Key",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The system's authorization functionality does not prevent one user from gaining access to another user's data or record by modifying the key value identifying the data."
+  },
+  {
+    "id": "CWE-640",
+    "name": "Weak Password Recovery Mechanism for Forgotten Password",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product contains a mechanism for users to recover or change their passwords without knowing the original password, but the mechanism is weak."
+  },
+  {
+    "id": "CWE-667",
+    "name": "Improper Locking",
+    "abstraction": "Class",
+    "status": "Draft",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product does not properly acquire or release a lock on a resource, leading to unexpected resource state changes and behaviors."
+  },
+  {
+    "id": "CWE-681",
+    "name": "Incorrect Conversion between Numeric Types",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "When converting from one data type to another, such as long to integer, data can be omitted or translated in a way that produces unexpected values. If the resulting values are used in a sensitive context, then dangerous behaviors may occur."
+  },
+  {
+    "id": "CWE-763",
+    "name": "Release of Invalid Pointer or Reference",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product attempts to return a memory resource to the system, but it calls the wrong release function or calls the appropriate release function incorrectly."
+  },
+  {
+    "id": "CWE-770",
+    "name": "Allocation of Resources Without Limits or Throttling",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product allocates a reusable resource or group of resources on behalf of an actor without imposing any intended restrictions on the size or number of resources that can be allocated."
+  },
+  {
+    "id": "CWE-772",
+    "name": "Missing Release of Resource after Effective Lifetime",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product does not release a resource after its effective lifetime has ended, i.e., after the resource is no longer needed."
+  },
+  {
+    "id": "CWE-776",
+    "name": "Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product uses XML documents and allows their structure to be defined with a Document Type Definition (DTD), but it does not properly control the number of recursive definitions of entities."
+  },
+  {
+    "id": "CWE-787",
+    "name": "Out-of-bounds Write",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product writes data past the end, or before the beginning, of the intended buffer."
+  },
+  {
+    "id": "CWE-798",
+    "name": "Use of Hard-coded Credentials",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product contains hard-coded credentials, such as a password or cryptographic key."
+  },
+  {
+    "id": "CWE-824",
+    "name": "Access of Uninitialized Pointer",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product accesses or uses a pointer that has not been initialized."
+  },
+  {
+    "id": "CWE-829",
+    "name": "Inclusion of Functionality from Untrusted Control Sphere",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product imports, requires, or includes executable functionality (such as a library) from a source that is outside of the intended control sphere."
+  },
+  {
+    "id": "CWE-835",
+    "name": "Loop with Unreachable Exit Condition ('Infinite Loop')",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product contains an iteration or loop with an exit condition that cannot be reached, i.e., an infinite loop."
+  },
+  {
+    "id": "CWE-838",
+    "name": "Inappropriate Encoding for Output Context",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product uses or specifies an encoding when generating output to a downstream component, but the specified encoding is not the same as the encoding that is expected by the downstream component."
+  },
+  {
+    "id": "CWE-843",
+    "name": "Access of Resource Using Incompatible Type ('Type Confusion')",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product allocates or initializes a resource such as a pointer, object, or variable using one type, but it later accesses that resource using a type that is incompatible with the original type."
+  },
+  {
+    "id": "CWE-908",
+    "name": "Use of Uninitialized Resource",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product uses or accesses a resource that has not been initialized."
+  },
+  {
+    "id": "CWE-909",
+    "name": "Missing Initialization of Resource",
+    "abstraction": "Class",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed-with-Review",
+    "description": "The product does not initialize a critical resource."
+  },
+  {
+    "id": "CWE-916",
+    "name": "Use of Password Hash With Insufficient Computational Effort",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product generates a hash for a password, but it uses a scheme that does not provide a sufficient level of computational effort that would make password cracking attacks infeasible or expensive."
+  },
+  {
+    "id": "CWE-917",
+    "name": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection')",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product constructs all or part of an expression language (EL) statement in a framework such as a Java Server Page (JSP) using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended EL statement before it is executed."
+  },
+  {
+    "id": "CWE-918",
+    "name": "Server-Side Request Forgery (SSRF)",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The web server receives a URL or similar request from an upstream component and retrieves the contents of this URL, but it does not sufficiently ensure that the request is being sent to the expected destination."
+  },
+  {
+    "id": "CWE-920",
+    "name": "Improper Restriction of Power Consumption",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product operates in an environment in which power is a limited resource that cannot be automatically replenished, but the product does not properly restrict the amount of power that its operation consumes."
+  },
+  {
+    "id": "CWE-924",
+    "name": "Improper Enforcement of Message Integrity During Transmission in a Communication Channel",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product establishes a communication channel with an endpoint and receives a message from that endpoint, but it does not sufficiently ensure that the message was not modified during transmission."
+  },
+  {
+    "id": "CWE-1021",
+    "name": "Improper Restriction of Rendered UI Layers or Frames",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The web application does not restrict or incorrectly restricts frame objects or UI layers that belong to another application or domain."
+  },
+  {
+    "id": "CWE-1188",
+    "name": "Initialization of a Resource with an Insecure Default",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product initializes or sets a resource with a default that is intended to be changed by the product's installer, administrator, or maintainer, but the default is not secure."
+  },
+  {
+    "id": "CWE-1236",
+    "name": "Improper Neutralization of Formula Elements in a CSV File",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product saves user-provided information into a Comma-Separated Value (CSV) file, but it does not neutralize or incorrectly neutralizes special elements that could be interpreted as a command when the file is opened by a spreadsheet product."
+  },
+  {
+    "id": "CWE-1284",
+    "name": "Improper Validation of Specified Quantity in Input",
+    "abstraction": "Base",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product receives input that is expected to specify a quantity (such as size or length), but it does not validate or incorrectly validates that the quantity has the required properties."
+  },
+  {
+    "id": "CWE-1321",
+    "name": "Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution')",
+    "abstraction": "Variant",
+    "status": "Incomplete",
+    "mapping_usage": "Allowed",
+    "description": "The product receives input from an upstream component that specifies attributes that are to be initialized or updated in an object, but it does not properly control modifications of attributes of the object prototype."
+  },
+  {
+    "id": "CWE-1333",
+    "name": "Inefficient Regular Expression Complexity",
+    "abstraction": "Base",
+    "status": "Draft",
+    "mapping_usage": "Allowed",
+    "description": "The product uses a regular expression with a worst-case computational complexity that is inefficient and possibly exponential."
+  }
+]
