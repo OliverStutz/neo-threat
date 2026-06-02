@@ -37,3 +37,5 @@ prompts/          System prompts (one .txt per agent)
 ```
 
 # See License in License.md and CLA.md
+
+This project bundles data from MITRE ATT&CK® and MITRE CWE™. See `THIRD_PARTY_NOTICES.md` for the required attribution and terms of use.
