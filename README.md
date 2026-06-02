@@ -31,7 +31,7 @@ Open `index.html` select your output from the Neo Threat, output in .artefacts
 ```
 contracts/        Pydantic models — one per artifact
 infrastructure/   Artifact store, concurrency, backend, base agent
-agents/           One file per agent (16 total)
+agents/           One file per agent (18 total)
 pipeline/         Orchestrator, repo-tree pre-step, deep-phase loop
 prompts/          System prompts (one .txt per agent)
 ```
